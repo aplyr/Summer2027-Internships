@@ -2,6 +2,580 @@
  "version": 1,
  "slug": "summer-2027-internships",
  "open": {
+  "micron.com::intern ssd firmware": {
+   "id": "af7bc9d4325d",
+   "company": "Micron",
+   "companyUrl": "https://aplyr.ai/companies/micron?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern - SSD Firmware",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "section": "hw",
+   "posted": "2026-12-19",
+   "added": "2026-12-19T07:03:00.000Z",
+   "url": "https://aplyr.ai/jobs/af7bc9d4325d/intern-ssd-firmware?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "formfactor.com::semiconductor engineering intern": {
+   "id": "ace70ef59a21",
+   "company": "FormFactor",
+   "companyUrl": "https://aplyr.ai/companies/formfactor?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Semiconductor Engineering Intern",
+   "locations": [
+    "Farmers Branch, TX"
+   ],
+   "section": "hw",
+   "posted": "2026-12-19",
+   "added": "2026-12-19T02:18:13.000Z",
+   "url": "https://aplyr.ai/jobs/ace70ef59a21/semiconductor-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-11"
+  },
+  "generac.com::intern it desk support": {
+   "id": "c5769f2229f8",
+   "company": "Generac",
+   "companyUrl": "https://aplyr.ai/companies/generac?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern IT - Desk Support",
+   "locations": [
+    "Waukesha, WI - USA"
+   ],
+   "section": "swe",
+   "posted": "2026-12-19",
+   "added": "2026-12-19T02:18:13.000Z",
+   "url": "https://aplyr.ai/jobs/c5769f2229f8/intern-it-desk-support?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "proofpoint.com::software engineer intern": {
+   "id": "565f38d4c919",
+   "company": "Proofpoint",
+   "companyUrl": "https://aplyr.ai/companies/proofpoint?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "section": "swe",
+   "posted": "2026-12-19",
+   "added": "2026-12-19T02:07:48.000Z",
+   "url": "https://aplyr.ai/jobs/565f38d4c919/software-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "trimble.com::technical support intern": {
+   "id": "3f92ba1d0fd8",
+   "company": "Trimble",
+   "companyUrl": "https://aplyr.ai/companies/trimble?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Technical Support Intern",
+   "locations": [
+    "US - CA, San Diego"
+   ],
+   "section": "swe",
+   "posted": "2026-12-19",
+   "added": "2026-12-19T02:07:48.000Z",
+   "url": "https://aplyr.ai/jobs/3f92ba1d0fd8/technical-support-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "universalmusic.com::universal music group 2027 summer internship program global technology graduate student program": {
+   "id": "b63ef2a1637e",
+   "company": "Universal Music Group",
+   "companyUrl": "https://aplyr.ai/companies/universalmusic?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program)",
+   "locations": [
+    "New York, New York"
+   ],
+   "section": "swe",
+   "posted": "2026-12-19",
+   "added": "2026-12-19T01:23:00.000Z",
+   "url": "https://aplyr.ai/jobs/b63ef2a1637e/universal-music-group-2027-summer-internship-program-global-technology-graduate-?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "lanteris.com::intern it support": {
+   "id": "7f63de5c740f",
+   "company": "Lanteris Space",
+   "companyUrl": "https://aplyr.ai/companies/lanteris?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern, IT Support",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "section": "swe",
+   "posted": "2026-12-19",
+   "added": "2026-12-19T01:11:56.000Z",
+   "url": "https://aplyr.ai/jobs/7f63de5c740f/intern-it-support?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "lanteris.com::intern it infrastructure": {
+   "id": "1963888e6340",
+   "company": "Lanteris Space",
+   "companyUrl": "https://aplyr.ai/companies/lanteris?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern, IT Infrastructure",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "section": "swe",
+   "posted": "2026-12-19",
+   "added": "2026-12-19T01:11:56.000Z",
+   "url": "https://aplyr.ai/jobs/1963888e6340/intern-it-infrastructure?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "lanteris.com::intern rf design engineering": {
+   "id": "9f7474cd1483",
+   "company": "Lanteris Space",
+   "companyUrl": "https://aplyr.ai/companies/lanteris?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern, RF Design Engineering",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "section": "hw",
+   "posted": "2026-12-19",
+   "added": "2026-12-19T01:11:56.000Z",
+   "url": "https://aplyr.ai/jobs/9f7474cd1483/intern-rf-design-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "allegion.com::summer intern product assurance test engineer": {
+   "id": "de2ab65bb64c",
+   "company": "Allegion",
+   "companyUrl": "https://aplyr.ai/companies/allegion?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Summer Intern -- Product Assurance Test Engineer",
+   "locations": [
+    "Farmington, CT"
+   ],
+   "section": "swe",
+   "posted": "2026-12-19",
+   "added": "2026-12-19T00:58:04.000Z",
+   "url": "https://aplyr.ai/jobs/de2ab65bb64c/summer-intern-product-assurance-test-engineer?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "gene.com::2027 summer intern ai for biology and translation aibt": {
+   "id": "add0087cc3d8",
+   "company": "Genentech",
+   "companyUrl": "https://aplyr.ai/companies/gene?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Summer Intern - AI for Biology and Translation (AIBT)",
+   "locations": [
+    "South San Francisco"
+   ],
+   "section": "data",
+   "posted": "2026-12-19",
+   "added": "2026-12-19T00:40:29.000Z",
+   "url": "https://aplyr.ai/jobs/add0087cc3d8/2027-summer-intern-ai-for-biology-and-translation-aibt?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "andersonsinc.com::security intern information services summer 2027": {
+   "id": "0394e8ed67b9",
+   "company": "The Andersons",
+   "companyUrl": "https://aplyr.ai/companies/andersonsinc?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Security Intern - Information Services (Summer 2027)",
+   "locations": [
+    "Maumee, OH"
+   ],
+   "section": "swe",
+   "posted": "2026-12-19",
+   "added": "2026-12-19T00:27:25.000Z",
+   "url": "https://aplyr.ai/jobs/0394e8ed67b9/security-intern-information-services-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "millerknoll.com::ai solutions engineering intern": {
+   "id": "cf7f6cca62e0",
+   "company": "MillerKnoll",
+   "companyUrl": "https://aplyr.ai/companies/millerknoll?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "AI Solutions Engineering Intern",
+   "locations": [
+    "MI - Holland"
+   ],
+   "section": "data",
+   "posted": "2026-12-18",
+   "added": "2026-12-18T23:49:29.000Z",
+   "url": "https://aplyr.ai/jobs/cf7f6cca62e0/ai-solutions-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "millerknoll.com::product data quality intern": {
+   "id": "73d851c09ebf",
+   "company": "MillerKnoll",
+   "companyUrl": "https://aplyr.ai/companies/millerknoll?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Product Data Quality Intern",
+   "locations": [
+    "MI - Holland"
+   ],
+   "section": "data",
+   "posted": "2026-12-18",
+   "added": "2026-12-18T23:49:29.000Z",
+   "url": "https://aplyr.ai/jobs/73d851c09ebf/product-data-quality-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "selinc.com::electrical engineering intern automation": {
+   "id": "26e6be1d282b",
+   "company": "Schweitzer Engineering Laboratories",
+   "companyUrl": "https://aplyr.ai/companies/selinc?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Electrical Engineering Intern - Automation",
+   "locations": [
+    "Georgia - Alpharetta"
+   ],
+   "section": "hw",
+   "posted": "2026-12-18",
+   "added": "2026-12-18T23:33:36.000Z",
+   "url": "https://aplyr.ai/jobs/26e6be1d282b/electrical-engineering-intern-automation?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "kontoorbrands.com::summer intern analytics data governance": {
+   "id": "58f4f4eb1755",
+   "company": "Kontoor Brands",
+   "companyUrl": "https://aplyr.ai/companies/kontoorbrands?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Summer Intern, Analytics & Data Governance",
+   "locations": [
+    "Greensboro, NC"
+   ],
+   "section": "data",
+   "posted": "2026-12-18",
+   "added": "2026-12-18T23:33:36.000Z",
+   "url": "https://aplyr.ai/jobs/58f4f4eb1755/summer-intern-analytics-data-governance?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "copart.com::software engineer intern": {
+   "id": "8a9c2bc0df45",
+   "company": "Copart",
+   "companyUrl": "https://aplyr.ai/companies/copart?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Dallas, TX - Headquarters"
+   ],
+   "section": "swe",
+   "posted": "2026-12-18",
+   "added": "2026-12-18T23:25:52.000Z",
+   "url": "https://aplyr.ai/jobs/8a9c2bc0df45/software-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "afginc.com::technical analyst intern summer 2027": {
+   "id": "678eec2cf8e8",
+   "company": "Great American Insurance Company",
+   "companyUrl": "https://aplyr.ai/companies/afginc?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Technical Analyst Intern - Summer 2027",
+   "locations": [
+    "Cincinnati, OH (USA)"
+   ],
+   "section": "data",
+   "posted": "2026-12-18",
+   "added": "2026-12-18T23:16:16.000Z",
+   "url": "https://aplyr.ai/jobs/678eec2cf8e8/technical-analyst-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "forwardnetworks.com::ui engineer intern": {
+   "id": "a10714dbb946",
+   "company": "Forward Networks",
+   "companyUrl": "https://aplyr.ai/companies/forwardnetworks?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "UI Engineer Intern",
+   "locations": [
+    "Santa Clara"
+   ],
+   "section": "swe",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T04:20:20.000Z",
+   "pay": "$40/hr",
+   "url": "https://aplyr.ai/jobs/a10714dbb946/ui-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "microsoft.com::research intern ai systems architecture codesign": {
+   "id": "a317956959c0",
+   "company": "Microsoft",
+   "companyUrl": "https://aplyr.ai/companies/microsoft?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Research Intern - AI Systems Architecture & Codesign",
+   "locations": [
+    "United States, California, Mountain View",
+    "United States, Washington, Redmond"
+   ],
+   "section": "data",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T06:32:24.000Z",
+   "url": "https://aplyr.ai/jobs/a317956959c0/research-intern-ai-systems-architecture-codesign?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "elementbiosciences.com::software automation test intern": {
+   "id": "ce9d5e64dd15",
+   "company": "Element Biosciences",
+   "companyUrl": "https://aplyr.ai/companies/elementbiosciences?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Software Automation Test Intern",
+   "locations": [
+    "San Diego - Headquarters"
+   ],
+   "section": "swe",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T05:46:54.000Z",
+   "pay": "$25–$40/hr",
+   "url": "https://aplyr.ai/jobs/ce9d5e64dd15/software-automation-test-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "rubrik.com::product management intern identity resilience summer 2027": {
+   "id": "b5bc0746de42",
+   "company": "Rubrik",
+   "companyUrl": "https://aplyr.ai/companies/rubrik?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Product Management Intern (Identity Resilience), Summer 2027",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "section": "pm",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T07:20:22.000Z",
+   "pay": "$60–$67/hr",
+   "url": "https://aplyr.ai/jobs/b5bc0746de42/product-management-intern-identity-resilience-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "ambiq.com::mcu software security summer intern": {
+   "id": "0c490ca172a8",
+   "company": "Ambiq",
+   "companyUrl": "https://aplyr.ai/companies/ambiq?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "MCU Software Security Summer Intern",
+   "locations": [
+    "Austin, Texas"
+   ],
+   "section": "swe",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T04:20:20.000Z",
+   "url": "https://aplyr.ai/jobs/0c490ca172a8/mcu-software-security-summer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-19"
+  },
+  "eulerity.ai::forward deployed engineer intern": {
+   "id": "49156ce9e705",
+   "company": "Eulerity",
+   "companyUrl": "https://aplyr.ai/companies/eulerity?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Forward Deployed Engineer Intern",
+   "locations": [
+    "New York, New York"
+   ],
+   "section": "swe",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T04:35:15.000Z",
+   "pay": "$18–$20/hr",
+   "url": "https://aplyr.ai/jobs/49156ce9e705/forward-deployed-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "eulerity.ai::ai first product manager intern": {
+   "id": "b841a6dcf3e2",
+   "company": "Eulerity",
+   "companyUrl": "https://aplyr.ai/companies/eulerity?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "AI-First Product Manager Intern",
+   "locations": [
+    "New York, New York"
+   ],
+   "section": "pm",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T04:35:15.000Z",
+   "pay": "$18–$20/hr",
+   "url": "https://aplyr.ai/jobs/b841a6dcf3e2/ai-first-product-manager-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "rubrik.com::software engineering intern summer 2027": {
+   "id": "668245cdccf8",
+   "company": "Rubrik",
+   "companyUrl": "https://aplyr.ai/companies/rubrik?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Software Engineering Intern, Summer 2027",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "section": "swe",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T07:20:22.000Z",
+   "pay": "$60–$63/hr",
+   "url": "https://aplyr.ai/jobs/668245cdccf8/software-engineering-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "planet.com::intern rf engineer": {
+   "id": "bf423b70a56a",
+   "company": "Planet Labs",
+   "companyUrl": "https://aplyr.ai/companies/planet?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern, RF Engineer",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "section": "hw",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T07:00:38.000Z",
+   "pay": "$40–$60/hr",
+   "url": "https://aplyr.ai/jobs/bf423b70a56a/intern-rf-engineer?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "rubrik.com::product management strategy intern mba summer 2027": {
+   "id": "3dc1a7f2d860",
+   "company": "Rubrik",
+   "companyUrl": "https://aplyr.ai/companies/rubrik?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Product Management Strategy Intern (MBA), Summer 2027",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "section": "pm",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T07:20:22.000Z",
+   "pay": "$60–$67/hr",
+   "url": "https://aplyr.ai/jobs/3dc1a7f2d860/product-management-strategy-intern-mba-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "rubrik.com::product management operations intern mba summer 2027": {
+   "id": "4e0310b52976",
+   "company": "Rubrik",
+   "companyUrl": "https://aplyr.ai/companies/rubrik?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Product Management Operations Intern (MBA), Summer 2027",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "section": "pm",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T07:20:22.000Z",
+   "pay": "$60–$67/hr",
+   "url": "https://aplyr.ai/jobs/4e0310b52976/product-management-operations-intern-mba-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "tanium.com::ai data scientist intern summer 2027": {
+   "id": "f6f1a564055a",
+   "company": "Tanium",
+   "companyUrl": "https://aplyr.ai/companies/tanium?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "AI Data Scientist Intern - Summer 2027",
+   "locations": [
+    "Durham, NC (Hybrid)",
+    "Emeryville, CA (Hybrid)"
+   ],
+   "section": "data",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T07:45:40.000Z",
+   "pay": "$55/hr",
+   "url": "https://aplyr.ai/jobs/f6f1a564055a/ai-data-scientist-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-19"
+  },
+  "marvell.com::digital ic design intern bs summer 2027": {
+   "id": "0b50802a1109",
+   "company": "Marvell",
+   "companyUrl": "https://aplyr.ai/companies/marvell?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Digital IC Design Intern, BS - Summer 2027",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "section": "hw",
+   "posted": "2026-12-18",
+   "added": "2026-12-18T18:32:01.000Z",
+   "url": "https://aplyr.ai/jobs/0b50802a1109/digital-ic-design-intern-bs-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "westerndigital.com::summer 2027 intern signal processing engineer": {
+   "id": "f129e6ef9274",
+   "company": "Western Digital",
+   "companyUrl": "https://aplyr.ai/companies/westerndigital?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Summer 2027 Intern - Signal Processing Engineer",
+   "locations": [
+    "Rochester"
+   ],
+   "section": "hw",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T05:55:44.000Z",
+   "pay": "$30.67–$40.89/hr",
+   "url": "https://aplyr.ai/jobs/f129e6ef9274/summer-2027-intern-signal-processing-engineer?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "caci.com::cyber engineering intern summer 2027": {
+   "id": "91daa7d27c68",
+   "company": "CACI International",
+   "companyUrl": "https://aplyr.ai/companies/caci?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Cyber Engineering Intern - Summer 2027",
+   "locations": [
+    "Aberdeen Proving Ground, MD"
+   ],
+   "section": "swe",
+   "posted": "2026-12-18",
+   "added": "2026-12-18T18:10:15.000Z",
+   "url": "https://aplyr.ai/jobs/91daa7d27c68/cyber-engineering-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "braze.com::application security intern": {
+   "id": "6cb23d7ee11b",
+   "company": "Braze",
+   "companyUrl": "https://aplyr.ai/companies/braze?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Application Security Intern",
+   "locations": [
+    "New York City"
+   ],
+   "section": "swe",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T05:17:12.000Z",
+   "pay": "$60/hr",
+   "url": "https://aplyr.ai/jobs/6cb23d7ee11b/application-security-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "gofundme.com::infrastructure security intern 2027": {
+   "id": "5ed8c8c5d135",
+   "company": "GoFundMe",
+   "companyUrl": "https://aplyr.ai/companies/gofundme?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Infrastructure Security Intern (2027)",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "section": "swe",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T06:01:07.000Z",
+   "pay": "$35/hr",
+   "url": "https://aplyr.ai/jobs/5ed8c8c5d135/infrastructure-security-intern-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
+  },
+  "elementbiosciences.com::ai intern": {
+   "id": "cb293eb73e66",
+   "company": "Element Biosciences",
+   "companyUrl": "https://aplyr.ai/companies/elementbiosciences?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "AI Intern",
+   "locations": [
+    "San Diego - Headquarters"
+   ],
+   "section": "data",
+   "posted": "2026-12-18",
+   "added": "2026-12-19T05:46:54.000Z",
+   "pay": "$25–$40/hr",
+   "url": "https://aplyr.ai/jobs/cb293eb73e66/ai-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "moog.com::intern design engineering embedded systems": {
+   "id": "423193130d73",
+   "company": "Moog",
+   "companyUrl": "https://aplyr.ai/companies/moog?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern, Design Engineering - Embedded Systems",
+   "locations": [
+    "Blacksburg, VA"
+   ],
+   "section": "hw",
+   "posted": "2026-12-18",
+   "added": "2026-12-18T20:22:14.000Z",
+   "url": "https://aplyr.ai/jobs/423193130d73/intern-design-engineering-embedded-systems?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
+  "biogen.com::intern real world data analytics": {
+   "id": "2a3898133acc",
+   "company": "Biogen",
+   "companyUrl": "https://aplyr.ai/companies/biogen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern, Real World Data Analytics",
+   "locations": [
+    "Remote"
+   ],
+   "remote": true,
+   "section": "data",
+   "posted": "2026-12-18",
+   "added": "2026-12-18T20:11:53.000Z",
+   "url": "https://aplyr.ai/jobs/2a3898133acc/intern-real-world-data-analytics?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
   "northropgrumman.com::2027 s w embedded engineering intern buffalo ny": {
    "id": "d30e3b095841",
    "company": "Northrop Grumman",
@@ -212,21 +786,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-18"
   },
-  "santander.com::2027 technology risk management summer intern": {
-   "id": "98c8d3ee9afb",
-   "company": "Santander",
-   "companyUrl": "https://aplyr.ai/companies/santander?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Technology Risk Management Summer Intern",
-   "locations": [
-    "Dallas"
-   ],
-   "section": "swe",
-   "posted": "2026-12-18",
-   "added": "2026-12-18T01:45:25.000Z",
-   "url": "https://aplyr.ai/jobs/98c8d3ee9afb/2027-technology-risk-management-summer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-18"
-  },
   "hitachi.com::industrial vlm knowledge ai intern": {
    "id": "3ac817ac16f2",
    "company": "Hitachi",
@@ -254,21 +813,6 @@
    "posted": "2026-12-18",
    "added": "2026-12-18T10:01:16.000Z",
    "url": "https://aplyr.ai/jobs/871a5997c018/growth-analytics-intern-applied-ai?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-12-18"
-  },
-  "spscommerce.com::software engineer intern": {
-   "id": "a8b676c9872b",
-   "company": "SPS Commerce",
-   "companyUrl": "https://aplyr.ai/companies/spscommerce?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Software Engineer Intern",
-   "locations": [
-    "US MN Minneapolis Office"
-   ],
-   "section": "swe",
-   "posted": "2026-12-18",
-   "added": "2026-12-18T01:12:08.000Z",
-   "url": "https://aplyr.ai/jobs/a8b676c9872b/software-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
    "firstSeen": "2026-12-18"
   },
   "gene.com::2027 summer intern co op ai evaluation and test engineering operational intelligence": {
@@ -316,6 +860,22 @@
    "url": "https://aplyr.ai/jobs/f4d018b93217/2027-analytics-data-product-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "noSponsorship": true,
    "firstSeen": "2026-12-18"
+  },
+  "shell.com::digital technology intern": {
+   "id": "5d8b999223ea",
+   "company": "Shell",
+   "companyUrl": "https://aplyr.ai/companies/shell?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Digital Technology Intern",
+   "locations": [
+    "Texas - Houston - Woodcreek"
+   ],
+   "section": "swe",
+   "posted": "2026-12-18",
+   "added": "2026-12-18T18:16:32.000Z",
+   "pay": "$117k–$123.5k/yr",
+   "url": "https://aplyr.ai/jobs/5d8b999223ea/digital-technology-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
   },
   "ama-inc.com::cyber security intern": {
    "id": "98383f8160dc",
@@ -510,6 +1070,21 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-17"
   },
+  "3m.com::internship 2027 mba product management intern transportation electronics business group tebg": {
+   "id": "26a3cfed3dfc",
+   "company": "3M",
+   "companyUrl": "https://aplyr.ai/companies/3m?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Internship - 2027 MBA Product Management Intern - Transportation & Electronics Business Group (TEBG)",
+   "locations": [
+    "US, Minnesota, Maplewood"
+   ],
+   "section": "pm",
+   "posted": "2026-12-17",
+   "added": "2026-12-18T18:10:15.000Z",
+   "url": "https://aplyr.ai/jobs/26a3cfed3dfc/internship-2027-mba-product-management-intern-transportation-electronics-busines?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
   "planet.com::intern radiometry software engineering calibration validation": {
    "id": "451ccdd7ef6f",
    "company": "Planet Labs",
@@ -693,20 +1268,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-17"
   },
-  "rbcroyalbank.com::2027 summer student opportunities capital markets qts software developer 4 months halifax": {
-   "id": "9ef31099c1a9",
-   "company": "Royal Bank of Canada",
-   "companyUrl": "https://aplyr.ai/companies/rbcroyalbank?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months, Halifax",
-   "locations": [
-    "90 WESTERN PKY:BEDFORD"
-   ],
-   "section": "swe",
-   "posted": "2026-12-17",
-   "added": "2026-12-17T05:09:44.000Z",
-   "url": "https://aplyr.ai/jobs/9ef31099c1a9/2027-summer-student-opportunities-capital-markets-qts-software-developer-4-month?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-12-17"
-  },
   "lucidmotors.com::intern it strategy analyst summer 2027": {
    "id": "d45049b6330b",
    "company": "Lucid Motors",
@@ -852,21 +1413,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-17"
   },
-  "ohiohealth.com::customer insights intern": {
-   "id": "d720a3979eb0",
-   "company": "OhioHealth",
-   "companyUrl": "https://aplyr.ai/companies/ohiohealth?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Customer Insights Intern",
-   "locations": [
-    "HYBRID - BLOM ADMINISTRATIVE CAMPUS"
-   ],
-   "section": "data",
-   "posted": "2026-12-17",
-   "added": "2026-12-17T01:20:57.000Z",
-   "url": "https://aplyr.ai/jobs/d720a3979eb0/customer-insights-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-17"
-  },
   "joinhandshake.com::software engineer intern": {
    "id": "4a160ee255b8",
    "company": "Handshake",
@@ -986,6 +1532,21 @@
    "url": "https://aplyr.ai/jobs/67ec588a9f4b/loss-management-it-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-12-17"
   },
+  "santander.com::2027 technology risk management summer intern": {
+   "id": "98c8d3ee9afb",
+   "company": "Santander",
+   "companyUrl": "https://aplyr.ai/companies/santander?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Technology Risk Management Summer Intern",
+   "locations": [
+    "Dallas"
+   ],
+   "section": "swe",
+   "posted": "2026-12-17",
+   "added": "2026-12-18T01:45:25.000Z",
+   "url": "https://aplyr.ai/jobs/98c8d3ee9afb/2027-technology-risk-management-summer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-18"
+  },
   "avinc.com::electrical engineering intern": {
    "id": "25acc405e36e",
    "company": "AeroVironment",
@@ -1076,20 +1637,6 @@
    "added": "2026-12-17T06:00:42.000Z",
    "pay": "$40–$45/hr",
    "url": "https://aplyr.ai/jobs/02504fd4ab4d/test-automation-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-12-17"
-  },
-  "marathonpetroleum.com::associate business systems analyst intern to full time conversion": {
-   "id": "3a953b801f01",
-   "company": "Marathon Petroleum",
-   "companyUrl": "https://aplyr.ai/companies/marathonpetroleum?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Associate Business Systems Analyst (Intern to Full-Time Conversion)",
-   "locations": [
-    "Findlay, Ohio"
-   ],
-   "section": "data",
-   "posted": "2026-12-16",
-   "added": "2026-12-16T23:17:32.000Z",
-   "url": "https://aplyr.ai/jobs/3a953b801f01/associate-business-systems-analyst-intern-to-full-time-conversion?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-12-17"
   },
   "merck.com::2027 future talent program global security and enterprise resilience intern": {
@@ -1256,21 +1803,6 @@
    "url": "https://aplyr.ai/jobs/90f18acd1fe9/ai-research-engineering-intern-1?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-12-17"
   },
-  "johnsoncontrols.com::hardware lab engineering intern": {
-   "id": "12a0da1eb250",
-   "company": "Johnson Controls",
-   "companyUrl": "https://aplyr.ai/companies/johnsoncontrols?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Hardware Lab Engineering Intern",
-   "locations": [
-    "Glendale-Wisconsin-United States of America"
-   ],
-   "section": "hw",
-   "posted": "2026-12-16",
-   "added": "2026-12-16T19:24:10.000Z",
-   "url": "https://aplyr.ai/jobs/12a0da1eb250/hardware-lab-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-16"
-  },
   "sra.samsung.com::2027 summer intern speech research asr interpretability": {
    "id": "56de29a5905f",
    "company": "Samsung Research America",
@@ -1286,21 +1818,6 @@
    "url": "https://aplyr.ai/jobs/56de29a5905f/2027-summer-intern-speech-research-asr-interpretability?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-17"
-  },
-  "bloomberg.com::data analyst intern": {
-   "id": "43efa4e33453",
-   "company": "Bloomberg",
-   "companyUrl": "https://aplyr.ai/companies/bloomberg?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Data Analyst Intern",
-   "locations": [
-    "Arlington, VA - 1801 S Bell (INDG)"
-   ],
-   "section": "data",
-   "posted": "2026-12-16",
-   "added": "2026-12-16T18:53:30.000Z",
-   "url": "https://aplyr.ai/jobs/43efa4e33453/data-analyst-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-16"
   },
   "kla.com::software engineering intern": {
    "id": "2a4e3ee1336c",
@@ -1453,21 +1970,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-17"
   },
-  "analog.com::finance and analytics ai intern": {
-   "id": "05654628c120",
-   "company": "Analog Devices",
-   "companyUrl": "https://aplyr.ai/companies/analog?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Finance and Analytics AI Intern",
-   "locations": [
-    "US, MA, Wilmington"
-   ],
-   "section": "data",
-   "posted": "2026-12-16",
-   "added": "2026-12-17T10:30:31.000Z",
-   "url": "https://aplyr.ai/jobs/05654628c120/finance-and-analytics-ai-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-17"
-  },
   "sony.com::research intern self evolving multimodal foundation models": {
    "id": "19d73fe84945",
    "company": "Sony",
@@ -1577,36 +2079,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-16"
   },
-  "nvidia.com::developer relations intern physical ai summer 2027": {
-   "id": "48423e6c992b",
-   "company": "NVIDIA",
-   "companyUrl": "https://aplyr.ai/companies/nvidia?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Developer Relations Intern, Physical AI - Summer 2027",
-   "locations": [
-    "US, CA, Santa Clara"
-   ],
-   "section": "data",
-   "posted": "2026-12-16",
-   "added": "2026-12-16T05:17:44.000Z",
-   "url": "https://aplyr.ai/jobs/48423e6c992b/developer-relations-intern-physical-ai-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-16"
-  },
-  "nvidia.com::applied physics ml research intern summer 2027": {
-   "id": "b5db3cf1336d",
-   "company": "NVIDIA",
-   "companyUrl": "https://aplyr.ai/companies/nvidia?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Applied Physics ML Research Intern - Summer 2027",
-   "locations": [
-    "US, CA, Santa Clara"
-   ],
-   "section": "data",
-   "posted": "2026-12-16",
-   "added": "2026-12-16T05:17:44.000Z",
-   "url": "https://aplyr.ai/jobs/b5db3cf1336d/applied-physics-ml-research-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-16"
-  },
   "nvidia.com::materials testing and validation intern liquid cooling lab summer 2027": {
    "id": "edc246385a4a",
    "company": "NVIDIA",
@@ -1621,6 +2093,21 @@
    "url": "https://aplyr.ai/jobs/edc246385a4a/materials-testing-and-validation-intern-liquid-cooling-lab-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-16"
+  },
+  "vertexinc.com::ai automation intern people + culture": {
+   "id": "4ccf80afc01e",
+   "company": "Vertex",
+   "companyUrl": "https://aplyr.ai/companies/vertexinc?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "AI & Automation Intern, People + Culture",
+   "locations": [
+    "Remote USA"
+   ],
+   "section": "data",
+   "posted": "2026-12-16",
+   "added": "2026-12-16T02:33:48.000Z",
+   "url": "https://aplyr.ai/jobs/4ccf80afc01e/ai-automation-intern-people-culture?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
   },
   "abbvie.com::2027 bioinformatics intern spatial transcriptomics llm based spatial analysis phd": {
    "id": "9e30a00a99bc",
@@ -1729,34 +2216,6 @@
    "noSponsorship": true,
    "firstSeen": "2026-12-16"
   },
-  "plains.com::intern cybersecurity and risk": {
-   "id": "e1114e11df16",
-   "company": "Plains All American Pipeline",
-   "companyUrl": "https://aplyr.ai/companies/plains?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern, Cybersecurity and Risk",
-   "locations": [
-    "Houston, TX"
-   ],
-   "section": "swe",
-   "posted": "2026-12-16",
-   "added": "2026-12-16T00:52:29.000Z",
-   "url": "https://aplyr.ai/jobs/e1114e11df16/intern-cybersecurity-and-risk?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-12-16"
-  },
-  "graniteconstruction.com::integration intern": {
-   "id": "9c218306ee85",
-   "company": "Granite Construction",
-   "companyUrl": "https://aplyr.ai/companies/graniteconstruction?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Integration Intern",
-   "locations": [
-    "Watsonville, California"
-   ],
-   "section": "swe",
-   "posted": "2026-12-16",
-   "added": "2026-12-16T00:52:29.000Z",
-   "url": "https://aplyr.ai/jobs/9c218306ee85/integration-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-12-16"
-  },
   "co.bot::ai research engineer intern": {
    "id": "836bd67084b4",
    "company": "Collaborative Robotics",
@@ -1817,21 +2276,6 @@
    "url": "https://aplyr.ai/jobs/52c803a8d829/test-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-12-17"
   },
-  "daimlertruck.com::supply chain artificial intelligence digital transformation intern": {
-   "id": "527c643503d4",
-   "company": "Daimler Truck",
-   "companyUrl": "https://aplyr.ai/companies/daimlertruck?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Supply Chain Artificial Intelligence & Digital Transformation Intern",
-   "locations": [
-    "Portland, OR US"
-   ],
-   "section": "data",
-   "posted": "2026-12-16",
-   "added": "2026-12-16T00:16:25.000Z",
-   "url": "https://aplyr.ai/jobs/527c643503d4/supply-chain-artificial-intelligence-digital-transformation-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-16"
-  },
   "t-mobile.com::summer 2027 ai product innovation internship": {
    "id": "4585a7edaf75",
    "company": "T-Mobile",
@@ -1859,6 +2303,7 @@
    "section": "data",
    "posted": "2026-12-15",
    "added": "2026-12-15T23:36:10.000Z",
+   "pay": "$20/hr",
    "url": "https://aplyr.ai/jobs/477825ba1898/intern-advanced-analytics-product-delivery?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-12-16"
   },
@@ -1874,20 +2319,6 @@
    "posted": "2026-12-15",
    "added": "2026-12-15T23:36:10.000Z",
    "url": "https://aplyr.ai/jobs/d2bfc13c879d/college-intern-digital-services?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-12-16"
-  },
-  "copart.com::technology product analyst intern": {
-   "id": "87b937a16a24",
-   "company": "Copart",
-   "companyUrl": "https://aplyr.ai/companies/copart?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Technology Product Analyst Intern",
-   "locations": [
-    "Dallas, TX - Headquarters"
-   ],
-   "section": "pm",
-   "posted": "2026-12-15",
-   "added": "2026-12-15T23:36:10.000Z",
-   "url": "https://aplyr.ai/jobs/87b937a16a24/technology-product-analyst-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-12-16"
   },
   "co.bot::swe intern platform": {
@@ -2306,6 +2737,36 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-15"
   },
+  "invenergy.com::intern data engineering operations engineering": {
+   "id": "ade16670c69d",
+   "company": "Invenergy",
+   "companyUrl": "https://aplyr.ai/companies/invenergy?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern, Data Engineering (Operations Engineering)",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "section": "data",
+   "posted": "2026-12-15",
+   "added": "2026-12-15T01:11:54.000Z",
+   "url": "https://aplyr.ai/jobs/ade16670c69d/intern-data-engineering-operations-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-15"
+  },
+  "invenergy.com::intern applied ai enterprise analytics ai": {
+   "id": "68dac7e1d394",
+   "company": "Invenergy",
+   "companyUrl": "https://aplyr.ai/companies/invenergy?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern, Applied AI (Enterprise Analytics & AI)",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "section": "data",
+   "posted": "2026-12-15",
+   "added": "2026-12-15T01:11:54.000Z",
+   "url": "https://aplyr.ai/jobs/68dac7e1d394/intern-applied-ai-enterprise-analytics-ai?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-15"
+  },
   "airbus.com::long term internship engineering applications developer": {
    "id": "b2ccae1083df",
    "company": "Airbus",
@@ -2351,20 +2812,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-15"
   },
-  "lnw.com::intern software engineering": {
-   "id": "7f4ea890d2b3",
-   "company": "Light & Wonder",
-   "companyUrl": "https://aplyr.ai/companies/lnw?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern Software Engineering",
-   "locations": [
-    "Las Vegas, NV"
-   ],
-   "section": "swe",
-   "posted": "2026-12-15",
-   "added": "2026-12-15T00:08:02.000Z",
-   "url": "https://aplyr.ai/jobs/7f4ea890d2b3/intern-software-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-12-15"
-  },
   "bloomenergy.com::procurement data analyst intern": {
    "id": "1347638ec09e",
    "company": "Bloom Energy",
@@ -2396,6 +2843,38 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-16"
   },
+  "nvidia.com::developer relations intern physical ai summer 2027": {
+   "id": "48423e6c992b",
+   "company": "NVIDIA",
+   "companyUrl": "https://aplyr.ai/companies/nvidia?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Developer Relations Intern, Physical AI - Summer 2027",
+   "locations": [
+    "US, CA, Santa Clara"
+   ],
+   "section": "data",
+   "posted": "2026-12-15",
+   "added": "2026-12-16T05:17:44.000Z",
+   "pay": "$20–$71/hr",
+   "url": "https://aplyr.ai/jobs/48423e6c992b/developer-relations-intern-physical-ai-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-16"
+  },
+  "nvidia.com::applied physics ml research intern summer 2027": {
+   "id": "b5db3cf1336d",
+   "company": "NVIDIA",
+   "companyUrl": "https://aplyr.ai/companies/nvidia?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Applied Physics ML Research Intern - Summer 2027",
+   "locations": [
+    "US, CA, Santa Clara"
+   ],
+   "section": "data",
+   "posted": "2026-12-15",
+   "added": "2026-12-16T05:17:44.000Z",
+   "pay": "$20–$94/hr",
+   "url": "https://aplyr.ai/jobs/b5db3cf1336d/applied-physics-ml-research-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-16"
+  },
   "fanniemae.com::campus data science intern analytics modeling program": {
    "id": "3a41e78bbfac",
    "company": "Fannie Mae",
@@ -2410,6 +2889,83 @@
    "pay": "$41.50/hr",
    "url": "https://aplyr.ai/jobs/3a41e78bbfac/campus-data-science-intern-analytics-modeling-program?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "noSponsorship": true,
+   "firstSeen": "2026-12-16"
+  },
+  "plains.com::intern cybersecurity and risk": {
+   "id": "e1114e11df16",
+   "company": "Plains All American Pipeline",
+   "companyUrl": "https://aplyr.ai/companies/plains?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern, Cybersecurity and Risk",
+   "locations": [
+    "Houston, TX"
+   ],
+   "section": "swe",
+   "posted": "2026-12-15",
+   "added": "2026-12-16T00:52:29.000Z",
+   "url": "https://aplyr.ai/jobs/e1114e11df16/intern-cybersecurity-and-risk?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-16"
+  },
+  "graniteconstruction.com::integration intern": {
+   "id": "9c218306ee85",
+   "company": "Granite Construction",
+   "companyUrl": "https://aplyr.ai/companies/graniteconstruction?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Integration Intern",
+   "locations": [
+    "Watsonville, California"
+   ],
+   "section": "swe",
+   "posted": "2026-12-15",
+   "added": "2026-12-16T00:52:29.000Z",
+   "pay": "$25/hr",
+   "url": "https://aplyr.ai/jobs/9c218306ee85/integration-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-16"
+  },
+  "gene.com::2027 summer intern ai biology translation data science statistics": {
+   "id": "5bb6c7973c78",
+   "company": "Genentech",
+   "companyUrl": "https://aplyr.ai/companies/gene?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Summer Intern - AI Biology & Translation, Data Science & Statistics",
+   "locations": [
+    "South San Francisco"
+   ],
+   "section": "data",
+   "posted": "2026-12-15",
+   "added": "2026-12-16T00:52:29.000Z",
+   "pay": "$47–$52/hr",
+   "url": "https://aplyr.ai/jobs/5bb6c7973c78/2027-summer-intern-ai-biology-translation-data-science-statistics?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-16"
+  },
+  "gene.com::2027 summer intern cscoe ai for drug discovery machine learning infrastructure": {
+   "id": "83b68497e9c2",
+   "company": "Genentech",
+   "companyUrl": "https://aplyr.ai/companies/gene?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure",
+   "locations": [
+    "South San Francisco"
+   ],
+   "section": "data",
+   "posted": "2026-12-15",
+   "added": "2026-12-16T00:52:29.000Z",
+   "pay": "$28–$52/hr",
+   "url": "https://aplyr.ai/jobs/83b68497e9c2/2027-summer-intern-cscoe-ai-for-drug-discovery-machine-learning-infrastructure?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-16"
+  },
+  "daimlertruck.com::supply chain artificial intelligence digital transformation intern": {
+   "id": "527c643503d4",
+   "company": "Daimler Truck",
+   "companyUrl": "https://aplyr.ai/companies/daimlertruck?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Supply Chain Artificial Intelligence & Digital Transformation Intern",
+   "locations": [
+    "Portland, OR US"
+   ],
+   "section": "data",
+   "posted": "2026-12-15",
+   "added": "2026-12-16T00:16:25.000Z",
+   "pay": "$21–$29/hr",
+   "url": "https://aplyr.ai/jobs/527c643503d4/supply-chain-artificial-intelligence-digital-transformation-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
    "firstSeen": "2026-12-16"
   },
   "samsung.com::product management intern": {
@@ -2518,22 +3074,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-16"
   },
-  "aecom.com::electrical engineering intern": {
-   "id": "79611b541937",
-   "company": "AECOM",
-   "companyUrl": "https://aplyr.ai/companies/aecom?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Electrical Engineering Intern",
-   "locations": [
-    "Chicago"
-   ],
-   "section": "hw",
-   "posted": "2026-12-14",
-   "added": "2026-12-16T10:31:14.000Z",
-   "pay": "$23.35–$32.11/hr",
-   "url": "https://aplyr.ai/jobs/79611b541937/electrical-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "noSponsorship": true,
-   "firstSeen": "2026-12-16"
-  },
   "lockheedmartin.com::multifunctional is analyst intern": {
    "id": "a65075eda33d",
    "company": "Lockheed Martin",
@@ -2579,35 +3119,22 @@
    "url": "https://aplyr.ai/jobs/1a399a7eca20/2027-summer-intern-data-science-and-reporting?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-12-15"
   },
-  "northropgrumman.com::2027 software engineer intern baltimore md": {
-   "id": "0bb395a1a9d5",
-   "company": "Northrop Grumman",
-   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Software Engineer Intern - Baltimore MD",
+  "kla.com::software engineering intern tooling analytics automation": {
+   "id": "2187692f5dd1",
+   "company": "KLA Corporation",
+   "companyUrl": "https://aplyr.ai/companies/kla?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Software Engineering Intern – Tooling Analytics & Automation",
    "locations": [
-    "United States-Maryland-Linthicum"
+    "Ann Arbor, MI",
+    "Phoenix, AZ"
    ],
    "section": "swe",
    "posted": "2026-12-14",
-   "added": "2026-12-14T19:05:17.000Z",
-   "url": "https://aplyr.ai/jobs/0bb395a1a9d5/2027-software-engineer-intern-baltimore-md?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "added": "2026-12-15T18:52:55.000Z",
+   "pay": "$29–$42/hr",
+   "url": "https://aplyr.ai/jobs/2187692f5dd1/software-engineering-intern-tooling-analytics-automation?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-12-15"
-  },
-  "northropgrumman.com::2027 electrical engineer intern mcclellan ca": {
-   "id": "19e16c5b9eb8",
-   "company": "Northrop Grumman",
-   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Electrical Engineer Intern -McClellan CA",
-   "locations": [
-    "United States-California-McClellan"
-   ],
-   "section": "hw",
-   "posted": "2026-12-14",
-   "added": "2026-12-14T19:05:17.000Z",
-   "url": "https://aplyr.ai/jobs/19e16c5b9eb8/2027-electrical-engineer-intern-mcclellan-ca?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-15"
+   "firstSeen": "2026-12-19"
   },
   "salesforce.com::summer 2027 intern ai builder": {
    "id": "844726fde536",
@@ -2680,12 +3207,27 @@
    "locations": [
     "Palo Alto, CA"
    ],
-   "section": "hw",
+   "section": "swe",
    "posted": "2026-12-14",
    "added": "2026-12-15T01:11:54.000Z",
    "pay": "$31/hr",
    "url": "https://aplyr.ai/jobs/6fe9bc7113ea/intern-electrical-test-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-12-15"
+  },
+  "loft.com::intern design sportswear denim": {
+   "id": "3a80d96cf990",
+   "company": "Loft",
+   "companyUrl": "https://aplyr.ai/companies/loft?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern: Design - Sportswear & Denim",
+   "locations": [
+    "New York Office"
+   ],
+   "section": "swe",
+   "posted": "2026-12-14",
+   "added": "2026-12-14T23:23:03.000Z",
+   "pay": "$20/hr",
+   "url": "https://aplyr.ai/jobs/3a80d96cf990/intern-design-sportswear-denim?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-19"
   },
   "freddiemac.com::software engineering and data intern summer 2027": {
    "id": "7c1ead919442",
@@ -3154,6 +3696,22 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-12"
   },
+  "simmonsbank.com::audit intern": {
+   "id": "92027d72a459",
+   "company": "Simmons Bank",
+   "companyUrl": "https://aplyr.ai/companies/simmonsbank?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Audit Intern",
+   "locations": [
+    "Little Rock, AR",
+    "Jackson, TN"
+   ],
+   "section": "swe",
+   "posted": "2026-12-11",
+   "added": "2026-12-12T02:27:05.000Z",
+   "url": "https://aplyr.ai/jobs/92027d72a459/audit-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
+  },
   "genpt.com::technology intern cybersecurity summer 2027": {
    "id": "f8d251894092",
    "company": "Genuine Parts Company",
@@ -3618,23 +4176,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-12"
   },
-  "homedepot.com::2027 summer internship software engineering": {
-   "id": "ab24f08db4de",
-   "company": "Home Depot",
-   "companyUrl": "https://aplyr.ai/companies/homedepot?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Summer Internship - Software Engineering",
-   "locations": [
-    "STORE SUPPORT CENTER, ATLANTA - 9090"
-   ],
-   "remote": true,
-   "section": "swe",
-   "posted": "2026-12-10",
-   "added": "2026-12-10T22:35:56.000Z",
-   "pay": "$24–$27/hr",
-   "url": "https://aplyr.ai/jobs/ab24f08db4de/2027-summer-internship-software-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-11"
-  },
   "hpe.com::cloud developer intern": {
    "id": "de83823bd94d",
    "company": "HPE",
@@ -3740,36 +4281,6 @@
    "url": "https://aplyr.ai/jobs/f307305e94fe/intern-it?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-13"
-  },
-  "smith-nephew.com::intern ai engineer r d": {
-   "id": "35268dcf57eb",
-   "company": "Smith & Nephew",
-   "companyUrl": "https://aplyr.ai/companies/smith-nephew?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern AI Engineer R&D",
-   "locations": [
-    "Andover, MA"
-   ],
-   "section": "data",
-   "posted": "2026-12-10",
-   "added": "2026-12-10T05:57:11.000Z",
-   "url": "https://aplyr.ai/jobs/35268dcf57eb/intern-ai-engineer-rd?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-11"
-  },
-  "smith-nephew.com::intern robotics software engineering": {
-   "id": "b40f913eccec",
-   "company": "Smith & Nephew",
-   "companyUrl": "https://aplyr.ai/companies/smith-nephew?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern Robotics Software Engineering",
-   "locations": [
-    "US - Pittsburgh, PA"
-   ],
-   "section": "swe",
-   "posted": "2026-12-10",
-   "added": "2026-12-10T01:12:49.000Z",
-   "url": "https://aplyr.ai/jobs/b40f913eccec/intern-robotics-software-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-10"
   },
   "untillabs.com::robotics software intern": {
    "id": "8f401530198d",
@@ -3895,21 +4406,6 @@
    "url": "https://aplyr.ai/jobs/704dfff7d3e9/2027-summer-internship-program-cybersecurity?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-16"
-  },
-  "formfactor.com::semiconductor engineering intern": {
-   "id": "515444bf115e",
-   "company": "FormFactor",
-   "companyUrl": "https://aplyr.ai/companies/formfactor?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Semiconductor Engineering Intern",
-   "locations": [
-    "Farmers Branch, TX"
-   ],
-   "section": "hw",
-   "posted": "2026-12-10",
-   "added": "2026-12-11T02:21:25.000Z",
-   "url": "https://aplyr.ai/jobs/515444bf115e/semiconductor-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-11"
   },
   "draper.com::software engineering intern summer 2027": {
    "id": "b85191497e56",
@@ -4354,21 +4850,6 @@
    "url": "https://aplyr.ai/jobs/bddd8835f274/summer-2027-internship-tableau-analytics-and-business-intelligence?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-12-11"
   },
-  "rtx.com::application resiliency governance intern summer 2027": {
-   "id": "f970c55ced9c",
-   "company": "RTX/Raytheon",
-   "companyUrl": "https://aplyr.ai/companies/rtx?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Application Resiliency & Governance Intern (Summer 2027)",
-   "locations": [
-    "US-CT-FARMINGTON-0004 ~ 4 Farm Springs Rd ~ 4 FARM SPRINGS"
-   ],
-   "section": "swe",
-   "posted": "2026-12-09",
-   "added": "2026-12-10T19:03:53.000Z",
-   "url": "https://aplyr.ai/jobs/f970c55ced9c/application-resiliency-governance-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-11"
-  },
   "rtx.com::advanced integrated surface sensors product management intern summer 2027": {
    "id": "14512d95a140",
    "company": "RTX/Raytheon",
@@ -4600,22 +5081,6 @@
    "pay": "$32–$38/hr",
    "url": "https://aplyr.ai/jobs/aa28b4474631/2027-machine-learning-engineering-graduate-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-12-15"
-  },
-  "baxter.com::intern data science": {
-   "id": "54fa77f1a0cb",
-   "company": "Baxter International",
-   "companyUrl": "https://aplyr.ai/companies/baxter?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern - Data Science",
-   "locations": [
-    "Round Lake, Illinois"
-   ],
-   "section": "data",
-   "posted": "2026-12-09",
-   "added": "2026-12-09T06:02:37.000Z",
-   "pay": "$26/hr",
-   "url": "https://aplyr.ai/jobs/54fa77f1a0cb/intern-data-science?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "noSponsorship": true,
-   "firstSeen": "2026-12-10"
   },
   "ambiq.com::physical design summer intern": {
    "id": "b9beaedf7314",
@@ -4866,7 +5331,7 @@
    "section": "data",
    "posted": "2026-12-08",
    "added": "2026-12-09T06:45:21.000Z",
-   "pay": "$46,592–$68,640/yr",
+   "pay": "$52,500–$68,640/yr",
    "url": "https://aplyr.ai/jobs/85719a61092f/2027-ai-and-people-transformation-intern-nyc?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-20"
@@ -5205,22 +5670,6 @@
    "url": "https://aplyr.ai/jobs/1de91a16c275/2027-computer-sciencedata-engineering-grad-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-12-10"
   },
-  "hpe.com::supply planning analytics intern": {
-   "id": "3ce6710dd1b6",
-   "company": "HPE",
-   "companyUrl": "https://aplyr.ai/companies/hpe?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Supply Planning & Analytics Intern",
-   "locations": [
-    "Sunnyvale, California"
-   ],
-   "section": "data",
-   "posted": "2026-12-08",
-   "added": "2026-12-09T09:31:53.000Z",
-   "pay": "$26–$30/hr",
-   "url": "https://aplyr.ai/jobs/3ce6710dd1b6/supply-planning-analytics-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-10"
-  },
   "monolithicpower.com::it helpdesk intern": {
    "id": "149598acb23b",
    "company": "Monolithic Power Systems",
@@ -5314,23 +5763,6 @@
    "noSponsorship": true,
    "firstSeen": "2026-12-09"
   },
-  "geico.com::tdp software and ai internship": {
-   "id": "52455d920366",
-   "company": "GEICO",
-   "companyUrl": "https://aplyr.ai/companies/geico?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "TDP Software and AI Internship",
-   "locations": [
-    "Bethesda, MD",
-    "New York City, NY",
-    "Palo Alto, CA"
-   ],
-   "section": "swe",
-   "posted": "2026-12-08",
-   "added": "2026-12-08T17:32:05.000Z",
-   "url": "https://aplyr.ai/jobs/52455d920366/tdp-software-and-ai-internship?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-15"
-  },
   "trace3.com::software engineer intern": {
    "id": "3565e9dbbb95",
    "company": "Trace3",
@@ -5387,23 +5819,6 @@
    "posted": "2026-12-07",
    "added": "2026-12-08T08:00:54.000Z",
    "url": "https://aplyr.ai/jobs/29f96bab239b/research-scientist-intern-foundation-models-world-models-and-closed-loop-rl?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-12-09"
-  },
-  "g2.com::ai engineering intern": {
-   "id": "c33731dde5fa",
-   "company": "G2",
-   "companyUrl": "https://aplyr.ai/companies/g2?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "AI Engineering Intern",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "remote": true,
-   "section": "data",
-   "posted": "2026-12-07",
-   "added": "2026-12-08T10:01:57.000Z",
-   "pay": "$24/hr",
-   "url": "https://aplyr.ai/jobs/c33731dde5fa/ai-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
    "firstSeen": "2026-12-09"
   },
   "abbvie.com::2027 rdqa external partner oversight intern": {
@@ -6943,21 +7358,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
   },
-  "northropgrumman.com::2027 network automation intern": {
-   "id": "051eb4cfa46f",
-   "company": "Northrop Grumman",
-   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Network Automation Intern",
-   "locations": [
-    "United States-California-Redondo Beach"
-   ],
-   "section": "swe",
-   "posted": "2026-12-03",
-   "added": "2026-12-04T19:04:28.000Z",
-   "url": "https://aplyr.ai/jobs/051eb4cfa46f/2027-network-automation-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-04"
-  },
   "kla.com::internship machine learning ai intern physics informed modeling of wafer shape and bonding induced overlay": {
    "id": "166d65243575",
    "company": "KLA Corporation",
@@ -7298,22 +7698,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-03"
   },
-  "gene.com::2027 summer intern systems biology ai for biology translation aibt": {
-   "id": "460274775191",
-   "company": "Genentech",
-   "companyUrl": "https://aplyr.ai/companies/gene?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Summer Intern - Systems Biology | AI for Biology Translation (AIBT)",
-   "locations": [
-    "South San Francisco"
-   ],
-   "section": "data",
-   "posted": "2026-12-03",
-   "added": "2026-12-09T07:34:03.000Z",
-   "pay": "$52/hr",
-   "url": "https://aplyr.ai/jobs/460274775191/2027-summer-intern-systems-biology-ai-for-biology-translation-aibt?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-10"
-  },
   "afginc.com::it asset management analyst intern summer 2027": {
    "id": "bb81285c930d",
    "company": "Great American Insurance Company",
@@ -7533,21 +7917,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
   },
-  "northropgrumman.com::2027 cyber systems engineer intern tampa fl": {
-   "id": "60fbee073dd9",
-   "company": "Northrop Grumman",
-   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Cyber Systems Engineer Intern-Tampa FL",
-   "locations": [
-    "United States-Florida-Tampa"
-   ],
-   "section": "swe",
-   "posted": "2026-12-02",
-   "added": "2026-12-02T19:05:11.000Z",
-   "url": "https://aplyr.ai/jobs/60fbee073dd9/2027-cyber-systems-engineer-intern-tampa-fl?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-03"
-  },
   "rtx.com::intern quality engineering summer 2027": {
    "id": "d6d1e05743d1",
    "company": "RTX/Raytheon",
@@ -7731,22 +8100,6 @@
    "url": "https://aplyr.ai/jobs/08db3037cfd9/state-street-enterprise-risk-management-centralized-modeling-analytics-and-opera?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-02"
-  },
-  "centene.com::quality strategy undergraduate summer intern": {
-   "id": "e28fcb04f224",
-   "company": "Centene",
-   "companyUrl": "https://aplyr.ai/companies/centene?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Quality Strategy Undergraduate Summer Intern",
-   "locations": [
-    "Remote-MO"
-   ],
-   "remote": true,
-   "section": "swe",
-   "posted": "2026-12-02",
-   "added": "2026-12-02T06:31:15.000Z",
-   "url": "https://aplyr.ai/jobs/e28fcb04f224/quality-strategy-undergraduate-summer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-16"
   },
   "blattnercompany.com::it help desk intern": {
    "id": "1c5cad0ebcf5",
@@ -8783,19 +9136,18 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-01"
   },
-  "signetjewelers.com::it analyst intern sap incentive management akron hybrid": {
-   "id": "4b65ae067715",
+  "signetjewelers.com::information security intern": {
+   "id": "edd625eb1484",
    "company": "Signet Jewelers",
    "companyUrl": "https://aplyr.ai/companies/signetjewelers?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "IT Analyst Intern- SAP Incentive Management (Akron/Hybrid)",
+   "title": "Information Security Intern",
    "locations": [
     "Support Center - Akron, OH"
    ],
    "section": "swe",
    "posted": "2026-11-30",
    "added": "2026-12-01T02:01:05.000Z",
-   "pay": "$18–$19.50/hr",
-   "url": "https://aplyr.ai/jobs/4b65ae067715/it-analyst-intern-sap-incentive-management-akronhybrid?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "url": "https://aplyr.ai/jobs/edd625eb1484/information-security-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-01"
   },
@@ -11119,51 +11471,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-29"
   },
-  "signetjewelers.com::tooling service desk intern hybrid akron": {
-   "id": "c08a8f9e0fd1",
-   "company": "Signet Jewelers",
-   "companyUrl": "https://aplyr.ai/companies/signetjewelers?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Tooling Service Desk Intern (Hybrid, Akron)",
-   "locations": [
-    "Support Center - Akron, OH"
-   ],
-   "section": "swe",
-   "posted": "2026-11-20",
-   "added": "2026-11-30T02:01:03.000Z",
-   "url": "https://aplyr.ai/jobs/c08a8f9e0fd1/tooling-service-desk-intern-hybrid-akron?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-01"
-  },
-  "signetjewelers.com::it corporate service desk intern": {
-   "id": "7eee925494f2",
-   "company": "Signet Jewelers",
-   "companyUrl": "https://aplyr.ai/companies/signetjewelers?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "IT Corporate Service Desk Intern",
-   "locations": [
-    "Support Center - Akron, OH"
-   ],
-   "section": "swe",
-   "posted": "2026-11-20",
-   "added": "2026-11-30T02:01:03.000Z",
-   "url": "https://aplyr.ai/jobs/7eee925494f2/it-corporate-service-desk-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-01"
-  },
-  "signetjewelers.com::application management software intern": {
-   "id": "d87210c785c6",
-   "company": "Signet Jewelers",
-   "companyUrl": "https://aplyr.ai/companies/signetjewelers?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Application Management Software Intern",
-   "locations": [
-    "Support Center - Akron, OH"
-   ],
-   "section": "swe",
-   "posted": "2026-11-20",
-   "added": "2026-11-30T02:01:03.000Z",
-   "url": "https://aplyr.ai/jobs/d87210c785c6/application-management-software-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-01"
-  },
   "trimble.com::workplace experience data and automation intern": {
    "id": "a30fd20850ed",
    "company": "Trimble",
@@ -11811,22 +12118,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-20"
   },
-  "nvidia.com::finance ai engineering intern summer 2027": {
-   "id": "e5a1b841e7aa",
-   "company": "NVIDIA",
-   "companyUrl": "https://aplyr.ai/companies/nvidia?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Finance AI Engineering Intern - Summer 2027",
-   "locations": [
-    "US, CA, Santa Clara"
-   ],
-   "section": "data",
-   "posted": "2026-11-19",
-   "added": "2026-11-20T05:17:31.000Z",
-   "pay": "$20–$71/hr",
-   "url": "https://aplyr.ai/jobs/e5a1b841e7aa/finance-ai-engineering-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-20"
-  },
   "hntb.com::new grad toll technology analyst i ned for current former hntb interns only": {
    "id": "3c3cac079587",
    "company": "HNTB",
@@ -12040,7 +12331,6 @@
     "Chicago, Illinois",
     "Cleveland, Ohio",
     "Orlando, Florida",
-    "Los Angeles, California",
     "Minneapolis, Minnesota",
     "Portland, Oregon",
     "Seattle, Washington"
@@ -12574,21 +12864,6 @@
    "noSponsorship": true,
    "firstSeen": "2026-11-28"
   },
-  "analog.com::analog design engineering intern summer 2027": {
-   "id": "91b280c6acea",
-   "company": "Analog Devices",
-   "companyUrl": "https://aplyr.ai/companies/analog?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Analog Design Engineering Intern - Summer 2027",
-   "locations": [
-    "US, TX, Dallas, Tollway"
-   ],
-   "section": "hw",
-   "posted": "2026-11-17",
-   "added": "2026-11-18T10:30:15.000Z",
-   "url": "https://aplyr.ai/jobs/91b280c6acea/analog-design-engineering-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-18"
-  },
   "amgen.com::grad intern product quality global chemistry manufacturing controls statistician summer 2027": {
    "id": "4e29036a89da",
    "company": "Amgen",
@@ -12681,21 +12956,6 @@
    "added": "2026-11-17T20:01:09.000Z",
    "pay": "$90,002–$193,752/yr",
    "url": "https://aplyr.ai/jobs/294ae06e8c6f/hpe-labs-ai-enablement-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-17"
-  },
-  "micron.com::intern dram customer enablement engineering": {
-   "id": "de771aa02327",
-   "company": "Micron",
-   "companyUrl": "https://aplyr.ai/companies/micron?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern - DRAM Customer Enablement Engineering",
-   "locations": [
-    "Boise, ID - Main Site"
-   ],
-   "section": "hw",
-   "posted": "2026-11-17",
-   "added": "2026-11-17T18:20:48.000Z",
-   "url": "https://aplyr.ai/jobs/de771aa02327/intern-dram-customer-enablement-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-17"
   },
@@ -12934,21 +13194,6 @@
    "posted": "2026-11-16",
    "added": "2026-11-27T14:32:39.000Z",
    "url": "https://aplyr.ai/jobs/f4d75870f7f6/intern-data-science?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-27"
-  },
-  "cbrands.com::intern human resources people analytics reporting": {
-   "id": "9b9082dca9c1",
-   "company": "Constellation Brands",
-   "companyUrl": "https://aplyr.ai/companies/cbrands?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern, Human Resources - People Analytics & Reporting",
-   "locations": [
-    "Rochester, New York"
-   ],
-   "section": "data",
-   "posted": "2026-11-16",
-   "added": "2026-11-27T14:32:39.000Z",
-   "url": "https://aplyr.ai/jobs/9b9082dca9c1/intern-human-resources-people-analytics-reporting?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-27"
   },
@@ -13459,21 +13704,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-28"
   },
-  "vizientinc.com::2027 summer internship contract operations analytics": {
-   "id": "8120c0795383",
-   "company": "Vizient",
-   "companyUrl": "https://aplyr.ai/companies/vizientinc?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Summer Internship - Contract Operations – Analytics",
-   "locations": [
-    "Chicago, IL 60607"
-   ],
-   "section": "data",
-   "posted": "2026-11-13",
-   "added": "2026-11-17T00:40:38.000Z",
-   "url": "https://aplyr.ai/jobs/8120c0795383/2027-summer-internship-contract-operations-analytics?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-17"
-  },
   "symbotic.com::intern phd applied scientist robotics planning": {
    "id": "bee62a378219",
    "company": "Symbotic",
@@ -13766,22 +13996,6 @@
    "url": "https://aplyr.ai/jobs/5d62d494ac55/summer-2027-data-science-intern-may-to-august?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-11-13"
   },
-  "eversource.com::2027 summer grid ops technology intern nh": {
-   "id": "e92fc7bb8d4c",
-   "company": "Eversource",
-   "companyUrl": "https://aplyr.ai/companies/eversource?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Summer Grid Ops Technology Intern (NH)",
-   "locations": [
-    "Manchester, NH"
-   ],
-   "section": "swe",
-   "posted": "2026-11-12",
-   "added": "2026-11-12T20:30:33.000Z",
-   "pay": "$21.20–$32.30/hr",
-   "url": "https://aplyr.ai/jobs/e92fc7bb8d4c/2027-summer-grid-ops-technology-intern-nh?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "noSponsorship": true,
-   "firstSeen": "2026-11-12"
-  },
   "ptc.com::creo core geometry intern summer 2027": {
    "id": "4684c3897028",
    "company": "PTC",
@@ -13812,21 +14026,6 @@
    "pay": "$35–$45/hr",
    "url": "https://aplyr.ai/jobs/a9047f09a987/embedded-software-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-11-16"
-  },
-  "rockwellautomation.com::intern software developer engineering": {
-   "id": "1a410a55caf4",
-   "company": "Rockwell Automation",
-   "companyUrl": "https://aplyr.ai/companies/rockwellautomation?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern, Software Developer/Engineering",
-   "locations": [
-    "Mequon, Wisconsin"
-   ],
-   "section": "swe",
-   "posted": "2026-11-12",
-   "added": "2026-11-17T00:21:03.000Z",
-   "url": "https://aplyr.ai/jobs/1a410a55caf4/intern-software-developerengineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-17"
   },
   "gd.com::jmsc p boundary enclave administrator intern": {
    "id": "7cb4e94060e3",
@@ -14093,36 +14292,6 @@
    "url": "https://aplyr.ai/jobs/d38243fb5a4e/machine-learning-engineering-intern-mastersphd-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "noSponsorship": true,
    "firstSeen": "2026-11-17"
-  },
-  "clarios.com::quality intern toledo oh summer 2027": {
-   "id": "6a496214a445",
-   "company": "Clarios",
-   "companyUrl": "https://aplyr.ai/companies/clarios?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Quality Intern - Toledo, OH (Summer 2027)",
-   "locations": [
-    "United States, Ohio, Holland"
-   ],
-   "section": "swe",
-   "posted": "2026-11-11",
-   "added": "2026-11-29T14:19:36.000Z",
-   "url": "https://aplyr.ai/jobs/6a496214a445/quality-intern-toledo-oh-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-05"
-  },
-  "arrowstreetcapital.com::quantitative developer intern summer 2027": {
-   "id": "6759507004e8",
-   "company": "Arrowstreet Capital",
-   "companyUrl": "https://aplyr.ai/companies/arrowstreetcapital?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Quantitative Developer Intern, Summer 2027",
-   "locations": [
-    "Boston"
-   ],
-   "section": "quant",
-   "posted": "2026-11-11",
-   "added": "2026-11-29T14:16:49.000Z",
-   "url": "https://aplyr.ai/jobs/6759507004e8/quantitative-developer-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-29"
   },
   "hntb.com::technology intern summer 2027": {
    "id": "16567a18d703",
@@ -14464,37 +14633,6 @@
    "noSponsorship": true,
    "firstSeen": "2026-11-11"
   },
-  "eversource.com::2027 summer gis intern nh": {
-   "id": "c5bd3e19b411",
-   "company": "Eversource",
-   "companyUrl": "https://aplyr.ai/companies/eversource?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Summer: GIS Intern (NH)",
-   "locations": [
-    "Manchester, NH"
-   ],
-   "section": "data",
-   "posted": "2026-11-10",
-   "added": "2026-11-10T20:30:12.000Z",
-   "pay": "$21.20–$32.30/hr",
-   "url": "https://aplyr.ai/jobs/c5bd3e19b411/2027-summer-gis-intern-nh?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "noSponsorship": true,
-   "firstSeen": "2026-11-11"
-  },
-  "vizientinc.com::2027 summer internship data management": {
-   "id": "364d7a9e0251",
-   "company": "Vizient",
-   "companyUrl": "https://aplyr.ai/companies/vizientinc?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Summer Internship - Data Management",
-   "locations": [
-    "Irving, TX 75062 Vizient Corporate HQ"
-   ],
-   "section": "data",
-   "posted": "2026-11-10",
-   "added": "2026-11-17T00:40:38.000Z",
-   "url": "https://aplyr.ai/jobs/364d7a9e0251/2027-summer-internship-data-management?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-17"
-  },
   "regalrexnord.com::information technology summer intern": {
    "id": "6205ab3dec27",
    "company": "Regal Rexnord",
@@ -14771,22 +14909,6 @@
    "added": "2026-11-10T13:30:57.000Z",
    "pay": "$32–$35/hr",
    "url": "https://aplyr.ai/jobs/a01d48331ff8/2027-defensive-cyber-operations-grad-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-11-10"
-  },
-  "hpe.com::wireless hardware engineering intern": {
-   "id": "8d606f4e057d",
-   "company": "HPE",
-   "companyUrl": "https://aplyr.ai/companies/hpe?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Wireless Hardware Engineering Intern",
-   "locations": [
-    "San Jose, California"
-   ],
-   "section": "hw",
-   "posted": "2026-11-09",
-   "added": "2026-11-10T09:30:24.000Z",
-   "pay": "$35–$41/hr",
-   "url": "https://aplyr.ai/jobs/8d606f4e057d/wireless-hardware-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
    "firstSeen": "2026-11-10"
   },
   "ge.com::design engineering intern bohemia ny summer 2027": {
@@ -15573,22 +15695,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-16"
   },
-  "nvidia.com::vlsi timing methodology intern summer 2027": {
-   "id": "74e6183631ed",
-   "company": "NVIDIA",
-   "companyUrl": "https://aplyr.ai/companies/nvidia?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "VLSI Timing Methodology Intern - Summer 2027",
-   "locations": [
-    "US, CA, Santa Clara"
-   ],
-   "section": "hw",
-   "posted": "2026-11-05",
-   "added": "2026-11-05T05:17:56.000Z",
-   "pay": "$20–$94/hr",
-   "url": "https://aplyr.ai/jobs/74e6183631ed/vlsi-timing-methodology-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-05"
-  },
   "nvidia.com::deep learning scientist intern llm multimodal and agentic ai summer 2027": {
    "id": "82e3ef3a2511",
    "company": "NVIDIA",
@@ -16207,20 +16313,6 @@
    "pay": "$30–$40/hr",
    "url": "https://aplyr.ai/jobs/c789b0cfa58e/summer-2027-game-engineer-intern-sports-fitness?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-11-16"
-  },
-  "mosaicco.com::artificial intelligence co op intern summer 2027": {
-   "id": "8c9ae72c4ac3",
-   "company": "Mosaic Company",
-   "companyUrl": "https://aplyr.ai/companies/mosaicco?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Artificial Intelligence Co-Op/Intern - Summer 2027",
-   "locations": [
-    "US - Tampa, FL (Lithia area)"
-   ],
-   "section": "data",
-   "posted": "2026-11-03",
-   "added": "2026-11-03T17:40:32.000Z",
-   "url": "https://aplyr.ai/jobs/8c9ae72c4ac3/artificial-intelligence-co-opintern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-11-03"
   },
   "unisys.com::digital ai marketing intern us": {
    "id": "6c78395285f2",
@@ -18821,21 +18913,6 @@
    "noSponsorship": true,
    "firstSeen": "2026-11-16"
   },
-  "highmark.com::summer 2027 digital operations business analyst engen undergraduate intern": {
-   "id": "b6ba3afb6b10",
-   "company": "Highmark Health",
-   "companyUrl": "https://aplyr.ai/companies/highmark?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Summer 2027 Digital Operations Business Analyst enGen Undergraduate Intern",
-   "locations": [
-    "Pittsburgh PA, 15222, PAP, Penn Avenue Place"
-   ],
-   "section": "data",
-   "posted": "2026-10-26",
-   "added": "2026-10-26T23:40:42.000Z",
-   "url": "https://aplyr.ai/jobs/b6ba3afb6b10/summer-2027-digital-operations-business-analyst-engen-undergraduate-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "noSponsorship": true,
-   "firstSeen": "2026-11-16"
-  },
   "firstquality.com::product development intern": {
    "id": "287b032b6a8d",
    "company": "First Quality",
@@ -20305,21 +20382,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-10-19"
   },
-  "allegion.com::summer intern advanced manufacturing engineering computer engineering": {
-   "id": "838db3740059",
-   "company": "Allegion",
-   "companyUrl": "https://aplyr.ai/companies/allegion?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Summer Intern - Advanced Manufacturing Engineering, Computer Engineering",
-   "locations": [
-    "Carmel, IN"
-   ],
-   "section": "hw",
-   "posted": "2026-10-19",
-   "added": "2026-11-17T00:50:43.000Z",
-   "url": "https://aplyr.ai/jobs/838db3740059/summer-intern-advanced-manufacturing-engineering-computer-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "noSponsorship": true,
-   "firstSeen": "2026-11-24"
-  },
   "hpe.com::asic intern": {
    "id": "8d4a87c4e151",
    "company": "HPE",
@@ -20505,21 +20567,6 @@
    "url": "https://aplyr.ai/jobs/37298b55614b/summer-intern-quality-engineer?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-24"
-  },
-  "allegion.com::summer intern product management": {
-   "id": "8c6dd8e8bb74",
-   "company": "Allegion",
-   "companyUrl": "https://aplyr.ai/companies/allegion?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Summer Intern - Product Management",
-   "locations": [
-    "Carmel, IN"
-   ],
-   "section": "pm",
-   "posted": "2026-10-18",
-   "added": "2026-11-17T00:50:43.000Z",
-   "url": "https://aplyr.ai/jobs/8c6dd8e8bb74/summer-intern-product-management?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-17"
   },
   "brunswick.com::mercury marine g3 software engineering intern": {
    "id": "9c5c521bfa90",
@@ -20770,7 +20817,6 @@
    "title": "Intern - Test Engineer (Summer 2027)",
    "locations": [
     "Buffalo Grove, IL",
-    "Nampa, ID",
     "Neenah, WI"
    ],
    "section": "swe",
@@ -21390,6 +21436,21 @@
    "added": "2026-10-17T22:27:12.000Z",
    "pay": "$9,400–$11,100/mo",
    "url": "https://aplyr.ai/jobs/9dc4975014c0/2027-intern-product-management-vehicle-autonomy-ms-or-mba?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-10-17"
+  },
+  "jpmorganchase.com::2027 ai research associate program internship": {
+   "id": "7438df9dcaec",
+   "company": "JPMorgan Chase",
+   "companyUrl": "https://aplyr.ai/companies/jpmorganchase?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 AI Research Associate Program - Internship",
+   "locations": [
+    "New York, NY"
+   ],
+   "section": "data",
+   "posted": "2026-10-14",
+   "added": "2026-10-17T21:49:19.000Z",
+   "url": "https://aplyr.ai/jobs/7438df9dcaec/2027-ai-research-associate-program-internship?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-10-17"
   },
@@ -22140,21 +22201,6 @@
    "added": "2026-10-17T22:22:16.000Z",
    "url": "https://aplyr.ai/jobs/40188f9ca7e5/intern-id1-ate-pi-engineer?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-10-26"
-  },
-  "harbingermotors.com::intern battery test": {
-   "id": "d1677ab81577",
-   "company": "Harbinger Motors",
-   "companyUrl": "https://aplyr.ai/companies/harbingermotors?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern, Battery Test",
-   "locations": [
-    "Garden Grove, CA"
-   ],
-   "section": "hw",
-   "posted": "2026-10-11",
-   "added": "2026-10-12T06:15:37.000Z",
-   "pay": "$25–$35/hr",
-   "url": "https://aplyr.ai/jobs/d1677ab81577/intern-battery-test?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-10-26"
   },
   "abbott.com::2027 it intern": {
@@ -23041,21 +23087,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-25"
   },
-  "veteransunited.com::intern software engineer summer 2027": {
-   "id": "dece72a6c54e",
-   "company": "Veterans United",
-   "companyUrl": "https://aplyr.ai/companies/veteransunited?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern - Software Engineer - Summer 2027",
-   "locations": [
-    "Remote MO"
-   ],
-   "remote": true,
-   "section": "swe",
-   "posted": "2026-10-06",
-   "added": "2026-10-18T00:22:00.000Z",
-   "url": "https://aplyr.ai/jobs/dece72a6c54e/intern-software-engineer-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-10-18"
-  },
   "global.abb::ai engineering business systems intern summer 2027": {
    "id": "e77befa2de59",
    "company": "ABB",
@@ -23443,23 +23474,6 @@
    "pay": "$18–$22/hr",
    "url": "https://aplyr.ai/jobs/abfb9ac4f652/audit-analyst-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-10-17"
-  },
-  "affirm.com::software engineer intern machine learning summer 2027 early career": {
-   "id": "7a4c214f213c",
-   "company": "Affirm",
-   "companyUrl": "https://aplyr.ai/companies/affirm?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
-   "locations": [
-    "San Francisco, California"
-   ],
-   "remote": true,
-   "section": "swe",
-   "posted": "2026-10-02",
-   "added": "2026-12-03T05:04:26.000Z",
-   "pay": "$60.58/hr",
-   "url": "https://aplyr.ai/jobs/7a4c214f213c/software-engineer-intern-machine-learning-summer-2027-early-career?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-03"
   },
   "affirm.com::software engineer intern summer 2027 early career": {
    "id": "a9c71dd81fdf",
@@ -23985,21 +23999,6 @@
    "posted": "2026-09-30",
    "added": "2026-12-08T04:20:46.000Z",
    "url": "https://aplyr.ai/jobs/bf8816b81109/data-platform-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-09"
-  },
-  "cargurus.com::data analytics engineer intern": {
-   "id": "4500088bfccd",
-   "company": "CarGurus",
-   "companyUrl": "https://aplyr.ai/companies/cargurus?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Data Analytics Engineer Intern",
-   "locations": [
-    "Boston, Massachusetts"
-   ],
-   "section": "data",
-   "posted": "2026-09-30",
-   "added": "2026-12-08T04:20:46.000Z",
-   "url": "https://aplyr.ai/jobs/4500088bfccd/data-analytics-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-09"
   },
@@ -24907,22 +24906,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-10-17"
   },
-  "waymo.com::2027 summer intern ms phd machine learning engineer": {
-   "id": "ee15a5244aba",
-   "company": "Waymo",
-   "companyUrl": "https://aplyr.ai/companies/waymo?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "section": "data",
-   "posted": "2026-09-22",
-   "added": "2026-09-23T08:01:44.000Z",
-   "pay": "$70–$85/hr",
-   "url": "https://aplyr.ai/jobs/ee15a5244aba/2027-summer-intern-msphd-machine-learning-engineer?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17"
-  },
   "esri.com::enterprise business intelligence internship": {
    "id": "b3a3357ac6ba",
    "company": "Esri",
@@ -24954,21 +24937,6 @@
    "url": "https://aplyr.ai/jobs/ee8b64ab6af4/security-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-15"
-  },
-  "aerospace.org::2027 modeling and simulation graduate intern communication and ground architectures": {
-   "id": "fa54c273d864",
-   "company": "Aerospace Corporation",
-   "companyUrl": "https://aplyr.ai/companies/aerospace?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Modeling and Simulation Graduate Intern - Communication and Ground Architectures",
-   "locations": [
-    "El Segundo, CA",
-    "Chantilly, VA"
-   ],
-   "section": "swe",
-   "posted": "2026-09-22",
-   "added": "2026-10-17T22:44:43.000Z",
-   "url": "https://aplyr.ai/jobs/fa54c273d864/2027-modeling-and-simulation-graduate-intern-communication-and-ground-architectu?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-10-18"
   },
   "kla.com::algorithm engineering intern ai computer vision software engineering": {
    "id": "797908fbc899",
@@ -25655,18 +25623,17 @@
    "firstSeen": "2026-12-11"
   },
   "crbgroup.com::electrical engineer intern summer 2027": {
-   "id": "f3695edfca45",
+   "id": "e478b63ef1fc",
    "company": "CRB",
    "companyUrl": "https://aplyr.ai/companies/crbgroup?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
    "title": "Electrical Engineer Intern (Summer 2027)",
    "locations": [
-    "Kalamazoo",
     "Kansas City"
    ],
    "section": "hw",
    "posted": "2026-09-15",
    "added": "2026-09-18T11:00:39.000Z",
-   "url": "https://aplyr.ai/jobs/f3695edfca45/electrical-engineer-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "url": "https://aplyr.ai/jobs/e478b63ef1fc/electrical-engineer-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-10-17"
   },
@@ -26245,22 +26212,6 @@
    "noSponsorship": true,
    "firstSeen": "2026-11-27"
   },
-  "schonfeld.com::2027 platform engineering intern": {
-   "id": "171ce25e8570",
-   "company": "Schonfeld",
-   "companyUrl": "https://aplyr.ai/companies/schonfeld?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Platform Engineering Intern",
-   "locations": [
-    "New York, New York"
-   ],
-   "section": "swe",
-   "posted": "2026-09-10",
-   "added": "2026-11-17T07:15:56.000Z",
-   "pay": "$100k–$110k/yr",
-   "url": "https://aplyr.ai/jobs/171ce25e8570/2027-platform-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-17"
-  },
   "aecom.com::transit bus engineering intern ii": {
    "id": "57cb60d4bf5d",
    "company": "AECOM",
@@ -26319,6 +26270,22 @@
    "url": "https://aplyr.ai/jobs/a3a11367178d/phd-intern-architecture-dsp-systems-architecture?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-10"
+  },
+  "immuta.com::platform site reliability engineering internship summer 2027": {
+   "id": "065afa2ae3bf",
+   "company": "Immuta",
+   "companyUrl": "https://aplyr.ai/companies/immuta?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Platform & Site Reliability Engineering Internship - Summer 2027",
+   "locations": [
+    "Columbus, OH"
+   ],
+   "section": "swe",
+   "posted": "2026-09-09",
+   "added": "2026-12-19T08:47:29.000Z",
+   "pay": "$25–$30/hr",
+   "url": "https://aplyr.ai/jobs/065afa2ae3bf/platform-site-reliability-engineering-internship-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-19"
   },
   "dominodatalab.com::software engineer intern campus recruiting 2027": {
    "id": "dbd47a3e6028",
@@ -26775,21 +26742,6 @@
    "url": "https://aplyr.ai/jobs/71d0489e33d1/2027-business-analytics-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-26"
-  },
-  "scale.com::software engineering intern summer 2027": {
-   "id": "d00300b6eaa6",
-   "company": "Scale AI",
-   "companyUrl": "https://aplyr.ai/companies/scale?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Software Engineering Intern (Summer 2027)",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "section": "swe",
-   "posted": "2026-09-04",
-   "added": "2026-09-17T07:15:43.000Z",
-   "url": "https://aplyr.ai/jobs/d00300b6eaa6/software-engineering-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
   },
   "copart.com::qa engineering intern": {
    "id": "09a5e06a914c",
@@ -27425,53 +27377,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-17"
   },
-  "ups.com::ups information security summer 2027 internship ky": {
-   "id": "959078299816",
-   "company": "UPS",
-   "companyUrl": "https://aplyr.ai/companies/ups?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "UPS Information Security Summer 2027 Internship - KY",
-   "locations": [
-    "US - AIR GROUP BUILDING (KYARP)",
-    "US - LOUISVILLE TECHNOLGY AND LOGISTIC CENTER (KYLOL)"
-   ],
-   "section": "swe",
-   "posted": "2026-08-31",
-   "added": "2026-10-17T22:41:46.000Z",
-   "url": "https://aplyr.ai/jobs/959078299816/ups-information-security-summer-2027-internship-ky?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
-  },
-  "ups.com::ups information security summer 2027 internship nj": {
-   "id": "dc220f238f78",
-   "company": "UPS",
-   "companyUrl": "https://aplyr.ai/companies/ups?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "UPS Information Security Summer 2027 Internship - NJ",
-   "locations": [
-    "US - UPS TECHNOLOGY HEADQUARTERS & DATACENTER (NJRAR)"
-   ],
-   "section": "swe",
-   "posted": "2026-08-31",
-   "added": "2026-10-17T22:41:46.000Z",
-   "url": "https://aplyr.ai/jobs/dc220f238f78/ups-information-security-summer-2027-internship-nj?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
-  },
-  "ups.com::ups information security summer 2027 internship ga": {
-   "id": "786ac3aa7a97",
-   "company": "UPS",
-   "companyUrl": "https://aplyr.ai/companies/ups?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "UPS Information Security Summer 2027 Internship - GA",
-   "locations": [
-    "US - UPS CORPORATE OFFICES (GACOR)",
-    "US - UPS SUPPLY CHAIN SOLUTIONS (GAAPR)"
-   ],
-   "section": "swe",
-   "posted": "2026-08-31",
-   "added": "2026-10-17T22:41:46.000Z",
-   "url": "https://aplyr.ai/jobs/786ac3aa7a97/ups-information-security-summer-2027-internship-ga?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
-  },
   "hpe.com::data science intern": {
    "id": "05ffe74a1de8",
    "company": "HPE",
@@ -27707,20 +27612,6 @@
    "added": "2026-09-17T08:46:09.000Z",
    "pay": "$17.05/hr",
    "url": "https://aplyr.ai/jobs/307728d364c3/social-network-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-11-10"
-  },
-  "auto-owners.com::data engineering internship summer 2027": {
-   "id": "634538632d37",
-   "company": "Auto-Owners Insurance",
-   "companyUrl": "https://aplyr.ai/companies/auto-owners?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Data Engineering Internship - Summer 2027",
-   "locations": [
-    "Lansing, MI"
-   ],
-   "section": "data",
-   "posted": "2026-08-26",
-   "added": "2026-08-27T07:00:48.000Z",
-   "url": "https://aplyr.ai/jobs/634538632d37/data-engineering-internship-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "firstSeen": "2026-11-10"
   },
   "auto-owners.com::software developer internship summer 2027": {
@@ -28678,6 +28569,935 @@
   }
  },
  "closed": {
+  "spscommerce.com::software engineer intern": {
+   "id": "a8b676c9872b",
+   "company": "SPS Commerce",
+   "companyUrl": "https://aplyr.ai/companies/spscommerce?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "US MN Minneapolis Office"
+   ],
+   "section": "swe",
+   "posted": "2026-12-18",
+   "added": "2026-12-18T01:12:08.000Z",
+   "url": "https://aplyr.ai/jobs/a8b676c9872b/software-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-18",
+   "closedAt": "2026-12-19"
+  },
+  "rbcroyalbank.com::2027 summer student opportunities capital markets qts software developer 4 months halifax": {
+   "id": "9ef31099c1a9",
+   "company": "Royal Bank of Canada",
+   "companyUrl": "https://aplyr.ai/companies/rbcroyalbank?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months, Halifax",
+   "locations": [
+    "90 WESTERN PKY:BEDFORD"
+   ],
+   "section": "swe",
+   "posted": "2026-12-17",
+   "added": "2026-12-17T05:09:44.000Z",
+   "url": "https://aplyr.ai/jobs/9ef31099c1a9/2027-summer-student-opportunities-capital-markets-qts-software-developer-4-month?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-17",
+   "closedAt": "2026-12-19"
+  },
+  "ohiohealth.com::customer insights intern": {
+   "id": "d720a3979eb0",
+   "company": "OhioHealth",
+   "companyUrl": "https://aplyr.ai/companies/ohiohealth?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Customer Insights Intern",
+   "locations": [
+    "HYBRID - BLOM ADMINISTRATIVE CAMPUS"
+   ],
+   "section": "data",
+   "posted": "2026-12-17",
+   "added": "2026-12-17T01:20:57.000Z",
+   "url": "https://aplyr.ai/jobs/d720a3979eb0/customer-insights-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-17",
+   "closedAt": "2026-12-19"
+  },
+  "marathonpetroleum.com::associate business systems analyst intern to full time conversion": {
+   "id": "3a953b801f01",
+   "company": "Marathon Petroleum",
+   "companyUrl": "https://aplyr.ai/companies/marathonpetroleum?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Associate Business Systems Analyst (Intern to Full-Time Conversion)",
+   "locations": [
+    "Findlay, Ohio"
+   ],
+   "section": "data",
+   "posted": "2026-12-16",
+   "added": "2026-12-16T23:17:32.000Z",
+   "url": "https://aplyr.ai/jobs/3a953b801f01/associate-business-systems-analyst-intern-to-full-time-conversion?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-17",
+   "closedAt": "2026-12-19"
+  },
+  "johnsoncontrols.com::hardware lab engineering intern": {
+   "id": "12a0da1eb250",
+   "company": "Johnson Controls",
+   "companyUrl": "https://aplyr.ai/companies/johnsoncontrols?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Hardware Lab Engineering Intern",
+   "locations": [
+    "Glendale-Wisconsin-United States of America"
+   ],
+   "section": "hw",
+   "posted": "2026-12-16",
+   "added": "2026-12-16T19:24:10.000Z",
+   "url": "https://aplyr.ai/jobs/12a0da1eb250/hardware-lab-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-16",
+   "closedAt": "2026-12-19"
+  },
+  "bloomberg.com::data analyst intern": {
+   "id": "43efa4e33453",
+   "company": "Bloomberg",
+   "companyUrl": "https://aplyr.ai/companies/bloomberg?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Data Analyst Intern",
+   "locations": [
+    "Arlington, VA - 1801 S Bell (INDG)"
+   ],
+   "section": "data",
+   "posted": "2026-12-16",
+   "added": "2026-12-16T18:53:30.000Z",
+   "url": "https://aplyr.ai/jobs/43efa4e33453/data-analyst-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-16",
+   "closedAt": "2026-12-19"
+  },
+  "analog.com::finance and analytics ai intern": {
+   "id": "05654628c120",
+   "company": "Analog Devices",
+   "companyUrl": "https://aplyr.ai/companies/analog?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Finance and Analytics AI Intern",
+   "locations": [
+    "US, MA, Wilmington"
+   ],
+   "section": "data",
+   "posted": "2026-12-16",
+   "added": "2026-12-17T10:30:31.000Z",
+   "url": "https://aplyr.ai/jobs/05654628c120/finance-and-analytics-ai-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-17",
+   "closedAt": "2026-12-19"
+  },
+  "copart.com::technology product analyst intern": {
+   "id": "87b937a16a24",
+   "company": "Copart",
+   "companyUrl": "https://aplyr.ai/companies/copart?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Technology Product Analyst Intern",
+   "locations": [
+    "Dallas, TX - Headquarters"
+   ],
+   "section": "pm",
+   "posted": "2026-12-15",
+   "added": "2026-12-15T23:36:10.000Z",
+   "url": "https://aplyr.ai/jobs/87b937a16a24/technology-product-analyst-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-16",
+   "closedAt": "2026-12-19"
+  },
+  "lnw.com::intern software engineering": {
+   "id": "7f4ea890d2b3",
+   "company": "Light & Wonder",
+   "companyUrl": "https://aplyr.ai/companies/lnw?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern Software Engineering",
+   "locations": [
+    "Las Vegas, NV"
+   ],
+   "section": "swe",
+   "posted": "2026-12-15",
+   "added": "2026-12-15T00:08:02.000Z",
+   "url": "https://aplyr.ai/jobs/7f4ea890d2b3/intern-software-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-12-15",
+   "closedAt": "2026-12-19"
+  },
+  "aecom.com::electrical engineering intern": {
+   "id": "79611b541937",
+   "company": "AECOM",
+   "companyUrl": "https://aplyr.ai/companies/aecom?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Electrical Engineering Intern",
+   "locations": [
+    "Chicago"
+   ],
+   "section": "hw",
+   "posted": "2026-12-14",
+   "added": "2026-12-16T10:31:14.000Z",
+   "pay": "$23.35–$32.11/hr",
+   "url": "https://aplyr.ai/jobs/79611b541937/electrical-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-16",
+   "closedAt": "2026-12-19"
+  },
+  "northropgrumman.com::2027 software engineer intern baltimore md": {
+   "id": "0bb395a1a9d5",
+   "company": "Northrop Grumman",
+   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Software Engineer Intern - Baltimore MD",
+   "locations": [
+    "United States-Maryland-Linthicum"
+   ],
+   "section": "swe",
+   "posted": "2026-12-14",
+   "added": "2026-12-14T19:05:17.000Z",
+   "url": "https://aplyr.ai/jobs/0bb395a1a9d5/2027-software-engineer-intern-baltimore-md?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-15",
+   "closedAt": "2026-12-19"
+  },
+  "northropgrumman.com::2027 electrical engineer intern mcclellan ca": {
+   "id": "19e16c5b9eb8",
+   "company": "Northrop Grumman",
+   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Electrical Engineer Intern -McClellan CA",
+   "locations": [
+    "United States-California-McClellan"
+   ],
+   "section": "hw",
+   "posted": "2026-12-14",
+   "added": "2026-12-14T19:05:17.000Z",
+   "url": "https://aplyr.ai/jobs/19e16c5b9eb8/2027-electrical-engineer-intern-mcclellan-ca?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-15",
+   "closedAt": "2026-12-19"
+  },
+  "homedepot.com::2027 summer internship software engineering": {
+   "id": "ab24f08db4de",
+   "company": "Home Depot",
+   "companyUrl": "https://aplyr.ai/companies/homedepot?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Summer Internship - Software Engineering",
+   "locations": [
+    "STORE SUPPORT CENTER, ATLANTA - 9090"
+   ],
+   "remote": true,
+   "section": "swe",
+   "posted": "2026-12-10",
+   "added": "2026-12-10T22:35:56.000Z",
+   "pay": "$24–$27/hr",
+   "url": "https://aplyr.ai/jobs/ab24f08db4de/2027-summer-internship-software-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-11",
+   "closedAt": "2026-12-19"
+  },
+  "smith-nephew.com::intern ai engineer r d": {
+   "id": "35268dcf57eb",
+   "company": "Smith & Nephew",
+   "companyUrl": "https://aplyr.ai/companies/smith-nephew?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern AI Engineer R&D",
+   "locations": [
+    "Andover, MA"
+   ],
+   "section": "data",
+   "posted": "2026-12-10",
+   "added": "2026-12-10T05:57:11.000Z",
+   "url": "https://aplyr.ai/jobs/35268dcf57eb/intern-ai-engineer-rd?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-11",
+   "closedAt": "2026-12-19"
+  },
+  "smith-nephew.com::intern robotics software engineering": {
+   "id": "b40f913eccec",
+   "company": "Smith & Nephew",
+   "companyUrl": "https://aplyr.ai/companies/smith-nephew?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern Robotics Software Engineering",
+   "locations": [
+    "US - Pittsburgh, PA"
+   ],
+   "section": "swe",
+   "posted": "2026-12-10",
+   "added": "2026-12-10T01:12:49.000Z",
+   "url": "https://aplyr.ai/jobs/b40f913eccec/intern-robotics-software-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-10",
+   "closedAt": "2026-12-19"
+  },
+  "rtx.com::application resiliency governance intern summer 2027": {
+   "id": "f970c55ced9c",
+   "company": "RTX/Raytheon",
+   "companyUrl": "https://aplyr.ai/companies/rtx?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Application Resiliency & Governance Intern (Summer 2027)",
+   "locations": [
+    "US-CT-FARMINGTON-0004 ~ 4 Farm Springs Rd ~ 4 FARM SPRINGS"
+   ],
+   "section": "swe",
+   "posted": "2026-12-09",
+   "added": "2026-12-10T19:03:53.000Z",
+   "url": "https://aplyr.ai/jobs/f970c55ced9c/application-resiliency-governance-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-11",
+   "closedAt": "2026-12-19"
+  },
+  "baxter.com::intern data science": {
+   "id": "54fa77f1a0cb",
+   "company": "Baxter International",
+   "companyUrl": "https://aplyr.ai/companies/baxter?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern - Data Science",
+   "locations": [
+    "Round Lake, Illinois"
+   ],
+   "section": "data",
+   "posted": "2026-12-09",
+   "added": "2026-12-09T06:02:37.000Z",
+   "pay": "$26/hr",
+   "url": "https://aplyr.ai/jobs/54fa77f1a0cb/intern-data-science?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-10",
+   "closedAt": "2026-12-19"
+  },
+  "hpe.com::supply planning analytics intern": {
+   "id": "3ce6710dd1b6",
+   "company": "HPE",
+   "companyUrl": "https://aplyr.ai/companies/hpe?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Supply Planning & Analytics Intern",
+   "locations": [
+    "Sunnyvale, California"
+   ],
+   "section": "data",
+   "posted": "2026-12-08",
+   "added": "2026-12-09T09:31:53.000Z",
+   "pay": "$26–$30/hr",
+   "url": "https://aplyr.ai/jobs/3ce6710dd1b6/supply-planning-analytics-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-10",
+   "closedAt": "2026-12-19"
+  },
+  "geico.com::tdp software and ai internship": {
+   "id": "52455d920366",
+   "company": "GEICO",
+   "companyUrl": "https://aplyr.ai/companies/geico?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "TDP Software and AI Internship",
+   "locations": [
+    "Bethesda, MD",
+    "New York City, NY",
+    "Palo Alto, CA"
+   ],
+   "section": "swe",
+   "posted": "2026-12-08",
+   "added": "2026-12-08T17:32:05.000Z",
+   "url": "https://aplyr.ai/jobs/52455d920366/tdp-software-and-ai-internship?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-15",
+   "closedAt": "2026-12-19"
+  },
+  "g2.com::ai engineering intern": {
+   "id": "c33731dde5fa",
+   "company": "G2",
+   "companyUrl": "https://aplyr.ai/companies/g2?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "AI Engineering Intern",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "remote": true,
+   "section": "data",
+   "posted": "2026-12-07",
+   "added": "2026-12-08T10:01:57.000Z",
+   "pay": "$24/hr",
+   "url": "https://aplyr.ai/jobs/c33731dde5fa/ai-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-09",
+   "closedAt": "2026-12-19"
+  },
+  "northropgrumman.com::2027 network automation intern": {
+   "id": "051eb4cfa46f",
+   "company": "Northrop Grumman",
+   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Network Automation Intern",
+   "locations": [
+    "United States-California-Redondo Beach"
+   ],
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-04T19:04:28.000Z",
+   "url": "https://aplyr.ai/jobs/051eb4cfa46f/2027-network-automation-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-04",
+   "closedAt": "2026-12-19"
+  },
+  "gene.com::2027 summer intern systems biology ai for biology translation aibt": {
+   "id": "460274775191",
+   "company": "Genentech",
+   "companyUrl": "https://aplyr.ai/companies/gene?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Summer Intern - Systems Biology | AI for Biology Translation (AIBT)",
+   "locations": [
+    "South San Francisco"
+   ],
+   "section": "data",
+   "posted": "2026-12-03",
+   "added": "2026-12-09T07:34:03.000Z",
+   "pay": "$52/hr",
+   "url": "https://aplyr.ai/jobs/460274775191/2027-summer-intern-systems-biology-ai-for-biology-translation-aibt?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-10",
+   "closedAt": "2026-12-19"
+  },
+  "northropgrumman.com::2027 cyber systems engineer intern tampa fl": {
+   "id": "60fbee073dd9",
+   "company": "Northrop Grumman",
+   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Cyber Systems Engineer Intern-Tampa FL",
+   "locations": [
+    "United States-Florida-Tampa"
+   ],
+   "section": "swe",
+   "posted": "2026-12-02",
+   "added": "2026-12-02T19:05:11.000Z",
+   "url": "https://aplyr.ai/jobs/60fbee073dd9/2027-cyber-systems-engineer-intern-tampa-fl?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-03",
+   "closedAt": "2026-12-19"
+  },
+  "centene.com::quality strategy undergraduate summer intern": {
+   "id": "e28fcb04f224",
+   "company": "Centene",
+   "companyUrl": "https://aplyr.ai/companies/centene?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Quality Strategy Undergraduate Summer Intern",
+   "locations": [
+    "Remote-MO"
+   ],
+   "remote": true,
+   "section": "swe",
+   "posted": "2026-12-02",
+   "added": "2026-12-02T06:31:15.000Z",
+   "url": "https://aplyr.ai/jobs/e28fcb04f224/quality-strategy-undergraduate-summer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-16",
+   "closedAt": "2026-12-19"
+  },
+  "signetjewelers.com::it analyst intern sap incentive management akron hybrid": {
+   "id": "4b65ae067715",
+   "company": "Signet Jewelers",
+   "companyUrl": "https://aplyr.ai/companies/signetjewelers?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "IT Analyst Intern- SAP Incentive Management (Akron/Hybrid)",
+   "locations": [
+    "Support Center - Akron, OH"
+   ],
+   "section": "swe",
+   "posted": "2026-11-30",
+   "added": "2026-12-01T02:01:05.000Z",
+   "pay": "$18–$19.50/hr",
+   "url": "https://aplyr.ai/jobs/4b65ae067715/it-analyst-intern-sap-incentive-management-akronhybrid?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-01",
+   "closedAt": "2026-12-19"
+  },
+  "signetjewelers.com::tooling service desk intern hybrid akron": {
+   "id": "c08a8f9e0fd1",
+   "company": "Signet Jewelers",
+   "companyUrl": "https://aplyr.ai/companies/signetjewelers?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Tooling Service Desk Intern (Hybrid, Akron)",
+   "locations": [
+    "Support Center - Akron, OH"
+   ],
+   "section": "swe",
+   "posted": "2026-11-20",
+   "added": "2026-11-30T02:01:03.000Z",
+   "url": "https://aplyr.ai/jobs/c08a8f9e0fd1/tooling-service-desk-intern-hybrid-akron?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-01",
+   "closedAt": "2026-12-19"
+  },
+  "signetjewelers.com::it corporate service desk intern": {
+   "id": "7eee925494f2",
+   "company": "Signet Jewelers",
+   "companyUrl": "https://aplyr.ai/companies/signetjewelers?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "IT Corporate Service Desk Intern",
+   "locations": [
+    "Support Center - Akron, OH"
+   ],
+   "section": "swe",
+   "posted": "2026-11-20",
+   "added": "2026-11-30T02:01:03.000Z",
+   "url": "https://aplyr.ai/jobs/7eee925494f2/it-corporate-service-desk-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-01",
+   "closedAt": "2026-12-19"
+  },
+  "signetjewelers.com::application management software intern": {
+   "id": "d87210c785c6",
+   "company": "Signet Jewelers",
+   "companyUrl": "https://aplyr.ai/companies/signetjewelers?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Application Management Software Intern",
+   "locations": [
+    "Support Center - Akron, OH"
+   ],
+   "section": "swe",
+   "posted": "2026-11-20",
+   "added": "2026-11-30T02:01:03.000Z",
+   "url": "https://aplyr.ai/jobs/d87210c785c6/application-management-software-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-01",
+   "closedAt": "2026-12-19"
+  },
+  "nvidia.com::finance ai engineering intern summer 2027": {
+   "id": "e5a1b841e7aa",
+   "company": "NVIDIA",
+   "companyUrl": "https://aplyr.ai/companies/nvidia?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Finance AI Engineering Intern - Summer 2027",
+   "locations": [
+    "US, CA, Santa Clara"
+   ],
+   "section": "data",
+   "posted": "2026-11-19",
+   "added": "2026-11-20T05:17:31.000Z",
+   "pay": "$20–$71/hr",
+   "url": "https://aplyr.ai/jobs/e5a1b841e7aa/finance-ai-engineering-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-20",
+   "closedAt": "2026-12-19"
+  },
+  "analog.com::analog design engineering intern summer 2027": {
+   "id": "91b280c6acea",
+   "company": "Analog Devices",
+   "companyUrl": "https://aplyr.ai/companies/analog?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Analog Design Engineering Intern - Summer 2027",
+   "locations": [
+    "US, TX, Dallas, Tollway"
+   ],
+   "section": "hw",
+   "posted": "2026-11-17",
+   "added": "2026-11-18T10:30:15.000Z",
+   "url": "https://aplyr.ai/jobs/91b280c6acea/analog-design-engineering-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-18",
+   "closedAt": "2026-12-19"
+  },
+  "micron.com::intern dram customer enablement engineering": {
+   "id": "de771aa02327",
+   "company": "Micron",
+   "companyUrl": "https://aplyr.ai/companies/micron?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern - DRAM Customer Enablement Engineering",
+   "locations": [
+    "Boise, ID - Main Site"
+   ],
+   "section": "hw",
+   "posted": "2026-11-17",
+   "added": "2026-11-17T18:20:48.000Z",
+   "url": "https://aplyr.ai/jobs/de771aa02327/intern-dram-customer-enablement-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-17",
+   "closedAt": "2026-12-19"
+  },
+  "cbrands.com::intern human resources people analytics reporting": {
+   "id": "9b9082dca9c1",
+   "company": "Constellation Brands",
+   "companyUrl": "https://aplyr.ai/companies/cbrands?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern, Human Resources - People Analytics & Reporting",
+   "locations": [
+    "Rochester, New York"
+   ],
+   "section": "data",
+   "posted": "2026-11-16",
+   "added": "2026-11-27T14:32:39.000Z",
+   "url": "https://aplyr.ai/jobs/9b9082dca9c1/intern-human-resources-people-analytics-reporting?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-27",
+   "closedAt": "2026-12-19"
+  },
+  "vizientinc.com::2027 summer internship contract operations analytics": {
+   "id": "8120c0795383",
+   "company": "Vizient",
+   "companyUrl": "https://aplyr.ai/companies/vizientinc?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Summer Internship - Contract Operations – Analytics",
+   "locations": [
+    "Chicago, IL 60607"
+   ],
+   "section": "data",
+   "posted": "2026-11-13",
+   "added": "2026-11-17T00:40:38.000Z",
+   "url": "https://aplyr.ai/jobs/8120c0795383/2027-summer-internship-contract-operations-analytics?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-17",
+   "closedAt": "2026-12-19"
+  },
+  "eversource.com::2027 summer grid ops technology intern nh": {
+   "id": "e92fc7bb8d4c",
+   "company": "Eversource",
+   "companyUrl": "https://aplyr.ai/companies/eversource?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Summer Grid Ops Technology Intern (NH)",
+   "locations": [
+    "Manchester, NH"
+   ],
+   "section": "swe",
+   "posted": "2026-11-12",
+   "added": "2026-11-12T20:30:33.000Z",
+   "pay": "$21.20–$32.30/hr",
+   "url": "https://aplyr.ai/jobs/e92fc7bb8d4c/2027-summer-grid-ops-technology-intern-nh?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-11-12",
+   "closedAt": "2026-12-19"
+  },
+  "rockwellautomation.com::intern software developer engineering": {
+   "id": "1a410a55caf4",
+   "company": "Rockwell Automation",
+   "companyUrl": "https://aplyr.ai/companies/rockwellautomation?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern, Software Developer/Engineering",
+   "locations": [
+    "Mequon, Wisconsin"
+   ],
+   "section": "swe",
+   "posted": "2026-11-12",
+   "added": "2026-11-17T00:21:03.000Z",
+   "url": "https://aplyr.ai/jobs/1a410a55caf4/intern-software-developerengineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-17",
+   "closedAt": "2026-12-19"
+  },
+  "clarios.com::quality intern toledo oh summer 2027": {
+   "id": "6a496214a445",
+   "company": "Clarios",
+   "companyUrl": "https://aplyr.ai/companies/clarios?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Quality Intern - Toledo, OH (Summer 2027)",
+   "locations": [
+    "United States, Ohio, Holland"
+   ],
+   "section": "swe",
+   "posted": "2026-11-11",
+   "added": "2026-11-29T14:19:36.000Z",
+   "url": "https://aplyr.ai/jobs/6a496214a445/quality-intern-toledo-oh-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05",
+   "closedAt": "2026-12-19"
+  },
+  "arrowstreetcapital.com::quantitative developer intern summer 2027": {
+   "id": "6759507004e8",
+   "company": "Arrowstreet Capital",
+   "companyUrl": "https://aplyr.ai/companies/arrowstreetcapital?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Quantitative Developer Intern, Summer 2027",
+   "locations": [
+    "Boston"
+   ],
+   "section": "quant",
+   "posted": "2026-11-11",
+   "added": "2026-11-29T14:16:49.000Z",
+   "url": "https://aplyr.ai/jobs/6759507004e8/quantitative-developer-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-29",
+   "closedAt": "2026-12-19"
+  },
+  "eversource.com::2027 summer gis intern nh": {
+   "id": "c5bd3e19b411",
+   "company": "Eversource",
+   "companyUrl": "https://aplyr.ai/companies/eversource?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Summer: GIS Intern (NH)",
+   "locations": [
+    "Manchester, NH"
+   ],
+   "section": "data",
+   "posted": "2026-11-10",
+   "added": "2026-11-10T20:30:12.000Z",
+   "pay": "$21.20–$32.30/hr",
+   "url": "https://aplyr.ai/jobs/c5bd3e19b411/2027-summer-gis-intern-nh?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-11-11",
+   "closedAt": "2026-12-19"
+  },
+  "vizientinc.com::2027 summer internship data management": {
+   "id": "364d7a9e0251",
+   "company": "Vizient",
+   "companyUrl": "https://aplyr.ai/companies/vizientinc?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Summer Internship - Data Management",
+   "locations": [
+    "Irving, TX 75062 Vizient Corporate HQ"
+   ],
+   "section": "data",
+   "posted": "2026-11-10",
+   "added": "2026-11-17T00:40:38.000Z",
+   "url": "https://aplyr.ai/jobs/364d7a9e0251/2027-summer-internship-data-management?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-17",
+   "closedAt": "2026-12-19"
+  },
+  "hpe.com::wireless hardware engineering intern": {
+   "id": "8d606f4e057d",
+   "company": "HPE",
+   "companyUrl": "https://aplyr.ai/companies/hpe?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Wireless Hardware Engineering Intern",
+   "locations": [
+    "San Jose, California"
+   ],
+   "section": "hw",
+   "posted": "2026-11-09",
+   "added": "2026-11-10T09:30:24.000Z",
+   "pay": "$35–$41/hr",
+   "url": "https://aplyr.ai/jobs/8d606f4e057d/wireless-hardware-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-19"
+  },
+  "nvidia.com::vlsi timing methodology intern summer 2027": {
+   "id": "74e6183631ed",
+   "company": "NVIDIA",
+   "companyUrl": "https://aplyr.ai/companies/nvidia?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "VLSI Timing Methodology Intern - Summer 2027",
+   "locations": [
+    "US, CA, Santa Clara"
+   ],
+   "section": "hw",
+   "posted": "2026-11-05",
+   "added": "2026-11-05T05:17:56.000Z",
+   "pay": "$20–$94/hr",
+   "url": "https://aplyr.ai/jobs/74e6183631ed/vlsi-timing-methodology-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-05",
+   "closedAt": "2026-12-19"
+  },
+  "mosaicco.com::artificial intelligence co op intern summer 2027": {
+   "id": "8c9ae72c4ac3",
+   "company": "Mosaic Company",
+   "companyUrl": "https://aplyr.ai/companies/mosaicco?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Artificial Intelligence Co-Op/Intern - Summer 2027",
+   "locations": [
+    "US - Tampa, FL (Lithia area)"
+   ],
+   "section": "data",
+   "posted": "2026-11-03",
+   "added": "2026-11-03T17:40:32.000Z",
+   "url": "https://aplyr.ai/jobs/8c9ae72c4ac3/artificial-intelligence-co-opintern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-11-03",
+   "closedAt": "2026-12-19"
+  },
+  "highmark.com::summer 2027 digital operations business analyst engen undergraduate intern": {
+   "id": "b6ba3afb6b10",
+   "company": "Highmark Health",
+   "companyUrl": "https://aplyr.ai/companies/highmark?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Summer 2027 Digital Operations Business Analyst enGen Undergraduate Intern",
+   "locations": [
+    "Pittsburgh PA, 15222, PAP, Penn Avenue Place"
+   ],
+   "section": "data",
+   "posted": "2026-10-26",
+   "added": "2026-10-26T23:40:42.000Z",
+   "url": "https://aplyr.ai/jobs/b6ba3afb6b10/summer-2027-digital-operations-business-analyst-engen-undergraduate-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-11-16",
+   "closedAt": "2026-12-19"
+  },
+  "allegion.com::summer intern advanced manufacturing engineering computer engineering": {
+   "id": "838db3740059",
+   "company": "Allegion",
+   "companyUrl": "https://aplyr.ai/companies/allegion?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Summer Intern - Advanced Manufacturing Engineering, Computer Engineering",
+   "locations": [
+    "Carmel, IN"
+   ],
+   "section": "hw",
+   "posted": "2026-10-19",
+   "added": "2026-11-17T00:50:43.000Z",
+   "url": "https://aplyr.ai/jobs/838db3740059/summer-intern-advanced-manufacturing-engineering-computer-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-11-24",
+   "closedAt": "2026-12-19"
+  },
+  "allegion.com::summer intern product management": {
+   "id": "8c6dd8e8bb74",
+   "company": "Allegion",
+   "companyUrl": "https://aplyr.ai/companies/allegion?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Summer Intern - Product Management",
+   "locations": [
+    "Carmel, IN"
+   ],
+   "section": "pm",
+   "posted": "2026-10-18",
+   "added": "2026-11-17T00:50:43.000Z",
+   "url": "https://aplyr.ai/jobs/8c6dd8e8bb74/summer-intern-product-management?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-17",
+   "closedAt": "2026-12-19"
+  },
+  "harbingermotors.com::intern battery test": {
+   "id": "d1677ab81577",
+   "company": "Harbinger Motors",
+   "companyUrl": "https://aplyr.ai/companies/harbingermotors?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern, Battery Test",
+   "locations": [
+    "Garden Grove, CA"
+   ],
+   "section": "hw",
+   "posted": "2026-10-11",
+   "added": "2026-10-12T06:15:37.000Z",
+   "pay": "$25–$35/hr",
+   "url": "https://aplyr.ai/jobs/d1677ab81577/intern-battery-test?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-10-26",
+   "closedAt": "2026-12-19"
+  },
+  "veteransunited.com::intern software engineer summer 2027": {
+   "id": "dece72a6c54e",
+   "company": "Veterans United",
+   "companyUrl": "https://aplyr.ai/companies/veteransunited?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Intern - Software Engineer - Summer 2027",
+   "locations": [
+    "Remote MO"
+   ],
+   "remote": true,
+   "section": "swe",
+   "posted": "2026-10-06",
+   "added": "2026-10-18T00:22:00.000Z",
+   "url": "https://aplyr.ai/jobs/dece72a6c54e/intern-software-engineer-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-10-18",
+   "closedAt": "2026-12-19"
+  },
+  "affirm.com::software engineer intern machine learning summer 2027 early career": {
+   "id": "7a4c214f213c",
+   "company": "Affirm",
+   "companyUrl": "https://aplyr.ai/companies/affirm?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
+   "locations": [
+    "San Francisco, California"
+   ],
+   "remote": true,
+   "section": "swe",
+   "posted": "2026-10-02",
+   "added": "2026-12-03T05:04:26.000Z",
+   "pay": "$60.58/hr",
+   "url": "https://aplyr.ai/jobs/7a4c214f213c/software-engineer-intern-machine-learning-summer-2027-early-career?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-03",
+   "closedAt": "2026-12-19"
+  },
+  "cargurus.com::data analytics engineer intern": {
+   "id": "4500088bfccd",
+   "company": "CarGurus",
+   "companyUrl": "https://aplyr.ai/companies/cargurus?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Data Analytics Engineer Intern",
+   "locations": [
+    "Boston, Massachusetts"
+   ],
+   "section": "data",
+   "posted": "2026-09-30",
+   "added": "2026-12-08T04:20:46.000Z",
+   "url": "https://aplyr.ai/jobs/4500088bfccd/data-analytics-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-09",
+   "closedAt": "2026-12-19"
+  },
+  "waymo.com::2027 summer intern ms phd machine learning engineer": {
+   "id": "ee15a5244aba",
+   "company": "Waymo",
+   "companyUrl": "https://aplyr.ai/companies/waymo?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "section": "data",
+   "posted": "2026-09-22",
+   "added": "2026-09-23T08:01:44.000Z",
+   "pay": "$70–$85/hr",
+   "url": "https://aplyr.ai/jobs/ee15a5244aba/2027-summer-intern-msphd-machine-learning-engineer?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-10-17",
+   "closedAt": "2026-12-19"
+  },
+  "aerospace.org::2027 modeling and simulation graduate intern communication and ground architectures": {
+   "id": "fa54c273d864",
+   "company": "Aerospace Corporation",
+   "companyUrl": "https://aplyr.ai/companies/aerospace?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Modeling and Simulation Graduate Intern - Communication and Ground Architectures",
+   "locations": [
+    "El Segundo, CA",
+    "Chantilly, VA"
+   ],
+   "section": "swe",
+   "posted": "2026-09-22",
+   "added": "2026-10-17T22:44:43.000Z",
+   "url": "https://aplyr.ai/jobs/fa54c273d864/2027-modeling-and-simulation-graduate-intern-communication-and-ground-architectu?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-10-18",
+   "closedAt": "2026-12-19"
+  },
+  "schonfeld.com::2027 platform engineering intern": {
+   "id": "171ce25e8570",
+   "company": "Schonfeld",
+   "companyUrl": "https://aplyr.ai/companies/schonfeld?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "2027 Platform Engineering Intern",
+   "locations": [
+    "New York, New York"
+   ],
+   "section": "swe",
+   "posted": "2026-09-10",
+   "added": "2026-11-17T07:15:56.000Z",
+   "pay": "$100k–$110k/yr",
+   "url": "https://aplyr.ai/jobs/171ce25e8570/2027-platform-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-17",
+   "closedAt": "2026-12-19"
+  },
+  "scale.com::software engineering intern summer 2027": {
+   "id": "d00300b6eaa6",
+   "company": "Scale AI",
+   "companyUrl": "https://aplyr.ai/companies/scale?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Software Engineering Intern (Summer 2027)",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "section": "swe",
+   "posted": "2026-09-04",
+   "added": "2026-09-17T07:15:43.000Z",
+   "url": "https://aplyr.ai/jobs/d00300b6eaa6/software-engineering-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-19"
+  },
+  "ups.com::ups information security summer 2027 internship ky": {
+   "id": "959078299816",
+   "company": "UPS",
+   "companyUrl": "https://aplyr.ai/companies/ups?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "UPS Information Security Summer 2027 Internship - KY",
+   "locations": [
+    "US - AIR GROUP BUILDING (KYARP)",
+    "US - LOUISVILLE TECHNOLGY AND LOGISTIC CENTER (KYLOL)"
+   ],
+   "section": "swe",
+   "posted": "2026-08-31",
+   "added": "2026-10-17T22:41:46.000Z",
+   "url": "https://aplyr.ai/jobs/959078299816/ups-information-security-summer-2027-internship-ky?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-19"
+  },
+  "ups.com::ups information security summer 2027 internship nj": {
+   "id": "dc220f238f78",
+   "company": "UPS",
+   "companyUrl": "https://aplyr.ai/companies/ups?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "UPS Information Security Summer 2027 Internship - NJ",
+   "locations": [
+    "US - UPS TECHNOLOGY HEADQUARTERS & DATACENTER (NJRAR)"
+   ],
+   "section": "swe",
+   "posted": "2026-08-31",
+   "added": "2026-10-17T22:41:46.000Z",
+   "url": "https://aplyr.ai/jobs/dc220f238f78/ups-information-security-summer-2027-internship-nj?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-19"
+  },
+  "ups.com::ups information security summer 2027 internship ga": {
+   "id": "786ac3aa7a97",
+   "company": "UPS",
+   "companyUrl": "https://aplyr.ai/companies/ups?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "UPS Information Security Summer 2027 Internship - GA",
+   "locations": [
+    "US - UPS CORPORATE OFFICES (GACOR)",
+    "US - UPS SUPPLY CHAIN SOLUTIONS (GAAPR)"
+   ],
+   "section": "swe",
+   "posted": "2026-08-31",
+   "added": "2026-10-17T22:41:46.000Z",
+   "url": "https://aplyr.ai/jobs/786ac3aa7a97/ups-information-security-summer-2027-internship-ga?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-19"
+  },
+  "auto-owners.com::data engineering internship summer 2027": {
+   "id": "634538632d37",
+   "company": "Auto-Owners Insurance",
+   "companyUrl": "https://aplyr.ai/companies/auto-owners?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
+   "title": "Data Engineering Internship - Summer 2027",
+   "locations": [
+    "Lansing, MI"
+   ],
+   "section": "data",
+   "posted": "2026-08-26",
+   "added": "2026-08-27T07:00:48.000Z",
+   "url": "https://aplyr.ai/jobs/634538632d37/data-engineering-internship-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-19"
+  },
   "psu.edu::antennas computational electromagnetics and propagation intern": {
    "id": "67bbc18bb311",
    "company": "Pennsylvania State University",
@@ -29000,22 +29820,6 @@
    "url": "https://aplyr.ai/jobs/132bdaf4241a/2027-summer-intern-ai-for-drug-discovery-aidd?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-20",
-   "closedAt": "2026-12-18"
-  },
-  "signetjewelers.com::information security intern": {
-   "id": "edd625eb1484",
-   "company": "Signet Jewelers",
-   "companyUrl": "https://aplyr.ai/companies/signetjewelers?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Information Security Intern",
-   "locations": [
-    "Support Center - Akron, OH"
-   ],
-   "section": "swe",
-   "posted": "2026-11-30",
-   "added": "2026-12-01T02:01:05.000Z",
-   "url": "https://aplyr.ai/jobs/edd625eb1484/information-security-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-01",
    "closedAt": "2026-12-18"
   },
   "signetjewelers.com::aws developer intern": {
@@ -29432,22 +30236,6 @@
    "firstSeen": "2026-10-20",
    "closedAt": "2026-12-18"
   },
-  "jpmorganchase.com::2027 ai research associate program internship": {
-   "id": "7438df9dcaec",
-   "company": "JPMorgan Chase",
-   "companyUrl": "https://aplyr.ai/companies/jpmorganchase?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 AI Research Associate Program - Internship",
-   "locations": [
-    "New York, NY"
-   ],
-   "section": "data",
-   "posted": "2026-10-14",
-   "added": "2026-10-17T21:49:19.000Z",
-   "url": "https://aplyr.ai/jobs/7438df9dcaec/2027-ai-research-associate-program-internship?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-18"
-  },
   "bosch.com::information security and privacy intern": {
    "id": "8b33aff07627",
    "company": "Bosch",
@@ -29626,38 +30414,6 @@
    "firstSeen": "2026-12-16",
    "closedAt": "2026-12-17"
   },
-  "gene.com::2027 summer intern ai biology translation data science statistics": {
-   "id": "5bb6c7973c78",
-   "company": "Genentech",
-   "companyUrl": "https://aplyr.ai/companies/gene?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Summer Intern - AI Biology & Translation, Data Science & Statistics",
-   "locations": [
-    "South San Francisco"
-   ],
-   "section": "data",
-   "posted": "2026-12-16",
-   "added": "2026-12-16T00:52:29.000Z",
-   "url": "https://aplyr.ai/jobs/5bb6c7973c78/2027-summer-intern-ai-biology-translation-data-science-statistics?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-16",
-   "closedAt": "2026-12-17"
-  },
-  "gene.com::2027 summer intern cscoe ai for drug discovery machine learning infrastructure": {
-   "id": "83b68497e9c2",
-   "company": "Genentech",
-   "companyUrl": "https://aplyr.ai/companies/gene?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure",
-   "locations": [
-    "South San Francisco"
-   ],
-   "section": "data",
-   "posted": "2026-12-16",
-   "added": "2026-12-16T00:52:29.000Z",
-   "url": "https://aplyr.ai/jobs/83b68497e9c2/2027-summer-intern-cscoe-ai-for-drug-discovery-machine-learning-infrastructure?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-16",
-   "closedAt": "2026-12-17"
-  },
   "ameren.com::intern robotics ai ot software development": {
    "id": "d3d96b77f46e",
    "company": "Ameren",
@@ -29687,38 +30443,6 @@
    "posted": "2026-12-15",
    "added": "2026-12-15T06:02:26.000Z",
    "url": "https://aplyr.ai/jobs/91dcd1a543b5/software-engineer-undergraduate-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-15",
-   "closedAt": "2026-12-17"
-  },
-  "invenergy.com::intern data engineering operations engineering": {
-   "id": "ade16670c69d",
-   "company": "Invenergy",
-   "companyUrl": "https://aplyr.ai/companies/invenergy?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern, Data Engineering (Operations Engineering)",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "section": "data",
-   "posted": "2026-12-15",
-   "added": "2026-12-15T01:11:54.000Z",
-   "url": "https://aplyr.ai/jobs/ade16670c69d/intern-data-engineering-operations-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-15",
-   "closedAt": "2026-12-17"
-  },
-  "invenergy.com::intern applied ai enterprise analytics ai": {
-   "id": "68dac7e1d394",
-   "company": "Invenergy",
-   "companyUrl": "https://aplyr.ai/companies/invenergy?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern, Applied AI (Enterprise Analytics & AI)",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "section": "data",
-   "posted": "2026-12-15",
-   "added": "2026-12-15T01:11:54.000Z",
-   "url": "https://aplyr.ai/jobs/68dac7e1d394/intern-applied-ai-enterprise-analytics-ai?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-15",
    "closedAt": "2026-12-17"
@@ -32951,851 +33675,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-27",
    "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university ai ran telecommunications engineer intern": {
-   "id": "fe03ddb30cc3",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University, AI RAN Telecommunications Engineer Intern",
-   "locations": [
-    "McLean, VA"
-   ],
-   "section": "data",
-   "posted": "2026-11-04",
-   "added": "2026-11-05T08:45:24.000Z",
-   "pay": "$53k–$108k/yr",
-   "url": "https://aplyr.ai/jobs/fe03ddb30cc3/university-ai-ran-telecommunications-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-05",
-   "closedAt": "2026-12-14"
-  },
-  "lseg.com::intern software engineer": {
-   "id": "45cccab3cb33",
-   "company": "LSEG",
-   "companyUrl": "https://aplyr.ai/companies/lseg?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern - Software Engineer",
-   "locations": [
-    "New York City"
-   ],
-   "section": "swe",
-   "posted": "2026-11-03",
-   "added": "2026-11-29T14:16:49.000Z",
-   "url": "https://aplyr.ai/jobs/45cccab3cb33/intern-software-engineer?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-29",
-   "closedAt": "2026-12-14"
-  },
-  "lseg.com::intern quantitative services": {
-   "id": "1f437cdf7a11",
-   "company": "LSEG",
-   "companyUrl": "https://aplyr.ai/companies/lseg?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern - Quantitative Services",
-   "locations": [
-    "Boston, Massachusetts"
-   ],
-   "section": "quant",
-   "posted": "2026-11-03",
-   "added": "2026-11-29T14:16:49.000Z",
-   "url": "https://aplyr.ai/jobs/1f437cdf7a11/intern-quantitative-services?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-08",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games data scientist intern royal oak mi": {
-   "id": "33974e422f73",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Data Scientist Intern - Royal Oak, MI",
-   "locations": [
-    "Detroit, MI"
-   ],
-   "section": "data",
-   "posted": "2026-11-02",
-   "added": "2026-11-02T19:30:56.000Z",
-   "pay": "$61.9k–$141k/yr",
-   "url": "https://aplyr.ai/jobs/33974e422f73/university-2027-summer-games-data-scientist-intern-royal-oak-mi?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-02",
-   "closedAt": "2026-12-14"
-  },
-  "zurnelkay.com::sales analytics intern summer 2027": {
-   "id": "9de852c8a434",
-   "company": "Zurn Elkay Water Solutions",
-   "companyUrl": "https://aplyr.ai/companies/zurnelkay?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Sales Analytics Intern (Summer 2027)",
-   "locations": [
-    "Milwaukee, WI"
-   ],
-   "section": "data",
-   "posted": "2026-10-30",
-   "added": "2026-11-29T22:50:55.000Z",
-   "url": "https://aplyr.ai/jobs/9de852c8a434/sales-analytics-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-01",
-   "closedAt": "2026-12-14"
-  },
-  "midlandsb.com::intern credit analyst": {
-   "id": "3f2af0c33a44",
-   "company": "Midland States Bank",
-   "companyUrl": "https://aplyr.ai/companies/midlandsb?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern - Credit Analyst",
-   "locations": [
-    "Rockford, IL"
-   ],
-   "section": "swe",
-   "posted": "2026-10-30",
-   "added": "2026-11-29T14:16:49.000Z",
-   "url": "https://aplyr.ai/jobs/3f2af0c33a44/intern-credit-analyst?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-11-29",
-   "closedAt": "2026-12-14"
-  },
-  "samsung.com/semiconductor::intern systems software engineering": {
-   "id": "c0e191a03d86",
-   "company": "Samsung Semiconductor",
-   "companyUrl": "https://aplyr.ai/companies/samsung?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern, Systems Software Engineering",
-   "locations": [
-    "San Jose, California"
-   ],
-   "section": "swe",
-   "posted": "2026-10-29",
-   "added": "2026-10-30T07:15:26.000Z",
-   "pay": "$28–$68/hr",
-   "url": "https://aplyr.ai/jobs/c0e191a03d86/intern-systems-software-engineering?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-30",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games data scientist intern colorado springs co": {
-   "id": "8cd81cafbc26",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University, 2027 Summer Games Data Scientist Intern - Colorado Springs, CO",
-   "locations": [
-    "Colorado Springs, CO"
-   ],
-   "section": "data",
-   "posted": "2026-10-28",
-   "added": "2026-10-29T08:45:08.000Z",
-   "pay": "$61.9k–$141k/yr",
-   "url": "https://aplyr.ai/jobs/8cd81cafbc26/university-2027-summer-games-data-scientist-intern-colorado-springs-co?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::test engineer intern": {
-   "id": "6502f77c0d52",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Test Engineer Intern",
-   "locations": [
-    "Lexington Park, MD"
-   ],
-   "section": "swe",
-   "posted": "2026-10-27",
-   "added": "2026-10-27T19:30:58.000Z",
-   "pay": "$52.9k–$108k/yr",
-   "url": "https://aplyr.ai/jobs/6502f77c0d52/test-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-28",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games software developer intern albuquerque nm": {
-   "id": "e9f219ae1f8e",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Software Developer Intern - Albuquerque, NM",
-   "locations": [
-    "Albuquerque, NM"
-   ],
-   "section": "swe",
-   "posted": "2026-10-26",
-   "added": "2026-10-27T08:45:18.000Z",
-   "pay": "$52.9k–$108k/yr",
-   "url": "https://aplyr.ai/jobs/e9f219ae1f8e/university-2027-summer-games-software-developer-intern-albuquerque-nm?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-27",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games data scientist intern lexington ma": {
-   "id": "2a226ab0c0cc",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Data Scientist Intern - Lexington, MA",
-   "locations": [
-    "Lexington, MA"
-   ],
-   "section": "data",
-   "posted": "2026-10-26",
-   "added": "2026-10-26T19:30:58.000Z",
-   "pay": "$61.9k–$141k/yr",
-   "url": "https://aplyr.ai/jobs/2a226ab0c0cc/university-2027-summer-games-data-scientist-intern-lexington-ma?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-27",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games cyber security intern lexington ma": {
-   "id": "191148bea975",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Cyber Security Intern - Lexington, MA",
-   "locations": [
-    "Lexington, MA"
-   ],
-   "section": "swe",
-   "posted": "2026-10-26",
-   "added": "2026-10-26T19:30:58.000Z",
-   "pay": "$52.9k–$108k/yr",
-   "url": "https://aplyr.ai/jobs/191148bea975/university-2027-summer-games-cyber-security-intern-lexington-ma?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-27",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games software developer intern dayton oh": {
-   "id": "dc8c05c307a8",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Software Developer Intern - Dayton, OH",
-   "locations": [
-    "Dayton, OH"
-   ],
-   "section": "swe",
-   "posted": "2026-10-26",
-   "added": "2026-10-27T08:45:18.000Z",
-   "pay": "$52.9k–$108k/yr",
-   "url": "https://aplyr.ai/jobs/dc8c05c307a8/university-2027-summer-games-software-developer-intern-dayton-oh?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-27",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games software developer intern royal oaks mi": {
-   "id": "cdaf47f314fd",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Software Developer Intern - Royal Oaks, MI",
-   "locations": [
-    "Detroit, MI"
-   ],
-   "section": "swe",
-   "posted": "2026-10-26",
-   "added": "2026-10-27T08:45:18.000Z",
-   "pay": "$52.9k–$108k/yr",
-   "url": "https://aplyr.ai/jobs/cdaf47f314fd/university-2027-summer-games-software-developer-intern-royal-oaks-mi?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-27",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games software developer intern lexington ma": {
-   "id": "f12b9793ec0e",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Software Developer Intern - Lexington, MA",
-   "locations": [
-    "Lexington, MA"
-   ],
-   "section": "swe",
-   "posted": "2026-10-26",
-   "added": "2026-10-26T19:30:58.000Z",
-   "pay": "$52.9k–$108k/yr",
-   "url": "https://aplyr.ai/jobs/f12b9793ec0e/university-2027-summer-games-software-developer-intern-lexington-ma?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-27",
-   "closedAt": "2026-12-14"
-  },
-  "wing.com::machine learning engineering intern summer 2027": {
-   "id": "9a8b2ec8a29c",
-   "company": "Wing (Alphabet)",
-   "companyUrl": "https://aplyr.ai/companies/wing?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Machine Learning Engineering Intern, Summer 2027",
-   "locations": [
-    "Palo Alto, California"
-   ],
-   "section": "data",
-   "posted": "2026-10-13",
-   "added": "2026-10-17T09:27:58.000Z",
-   "pay": "$128k–$135k/yr",
-   "url": "https://aplyr.ai/jobs/9a8b2ec8a29c/machine-learning-engineering-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "leidos.com::systems integration and software engineer intern": {
-   "id": "dd958ee9e88e",
-   "company": "Leidos",
-   "companyUrl": "https://aplyr.ai/companies/leidos?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Systems, Integration and Software Engineer Intern",
-   "locations": [
-    "Atlantic City, NJ"
-   ],
-   "section": "swe",
-   "posted": "2026-10-08",
-   "added": "2026-10-17T22:13:45.000Z",
-   "pay": "$48,100–$86,950/yr",
-   "url": "https://aplyr.ai/jobs/dd958ee9e88e/systems-integration-and-software-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "seatgeek.com::software engineer internship": {
-   "id": "3aa0019ab340",
-   "company": "SeatGeek",
-   "companyUrl": "https://aplyr.ai/companies/seatgeek?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Software Engineer - Internship",
-   "locations": [
-    "New York, New York"
-   ],
-   "section": "swe",
-   "posted": "2026-09-23",
-   "added": "2026-09-24T07:30:58.000Z",
-   "pay": "$55/hr",
-   "url": "https://aplyr.ai/jobs/3aa0019ab340/software-engineer-internship?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "xpeng.com::ai research intern predictive world model": {
-   "id": "dca691f4a46a",
-   "company": "XPENG Motors",
-   "companyUrl": "https://aplyr.ai/companies/xpeng?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "AI Research Intern – Predictive World Model",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "section": "data",
-   "posted": "2026-09-18",
-   "added": "2026-09-18T08:01:05.000Z",
-   "url": "https://aplyr.ai/jobs/dca691f4a46a/ai-research-intern-predictive-world-model?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games software developer intern charleston sc": {
-   "id": "7a38db9f7ee3",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Software Developer Intern - Charleston, SC",
-   "locations": [
-    "Charleston, SC"
-   ],
-   "section": "swe",
-   "posted": "2026-09-17",
-   "added": "2026-10-17T22:26:50.000Z",
-   "pay": "$52.9k–$108k/yr",
-   "url": "https://aplyr.ai/jobs/7a38db9f7ee3/university-2027-summer-games-software-developer-intern-charleston-sc?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games data scientist intern charleston sc": {
-   "id": "e01bd7e4ba34",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Data Scientist Intern - Charleston, SC",
-   "locations": [
-    "Charleston, SC"
-   ],
-   "section": "data",
-   "posted": "2026-09-17",
-   "added": "2026-10-17T22:26:50.000Z",
-   "pay": "$61.9k–$141k/yr",
-   "url": "https://aplyr.ai/jobs/e01bd7e4ba34/university-2027-summer-games-data-scientist-intern-charleston-sc?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games software developer intern rome ny": {
-   "id": "e35c830461d4",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University, 2027 Summer Games Software Developer Intern - Rome, NY",
-   "locations": [
-    "Rome, NY"
-   ],
-   "section": "swe",
-   "posted": "2026-09-17",
-   "added": "2026-10-17T22:26:50.000Z",
-   "pay": "$52.9k–$108k/yr",
-   "url": "https://aplyr.ai/jobs/e35c830461d4/university-2027-summer-games-software-developer-intern-rome-ny?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games data scientist intern rome ny": {
-   "id": "4f49263ab16d",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University, 2027 Summer Games Data Scientist Intern - Rome, NY",
-   "locations": [
-    "Rome, NY"
-   ],
-   "section": "data",
-   "posted": "2026-09-17",
-   "added": "2026-10-17T22:26:50.000Z",
-   "pay": "$61.9k–$141k/yr",
-   "url": "https://aplyr.ai/jobs/4f49263ab16d/university-2027-summer-games-data-scientist-intern-rome-ny?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games data scientist intern huntsville al": {
-   "id": "8b1a3bd3de11",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Data Scientist Intern - Huntsville, AL",
-   "locations": [
-    "Huntsville, AL"
-   ],
-   "section": "data",
-   "posted": "2026-09-17",
-   "added": "2026-10-17T22:26:50.000Z",
-   "pay": "$61.9k–$141k/yr",
-   "url": "https://aplyr.ai/jobs/8b1a3bd3de11/university-2027-summer-games-data-scientist-intern-huntsville-al?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games data scientist intern annapolis junction md": {
-   "id": "9ed7c75c6189",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Data Scientist Intern - Annapolis Junction, MD",
-   "locations": [
-    "Annapolis Junction, MD"
-   ],
-   "section": "data",
-   "posted": "2026-09-17",
-   "added": "2026-10-17T22:26:50.000Z",
-   "pay": "$61.9k–$141k/yr",
-   "url": "https://aplyr.ai/jobs/9ed7c75c6189/university-2027-summer-games-data-scientist-intern-annapolis-junction-md?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games data scientist intern ft walton beach fl": {
-   "id": "8b564cdb82fa",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Data Scientist Intern - Ft. Walton Beach, FL",
-   "locations": [
-    "Fort Walton Beach, FL"
-   ],
-   "section": "data",
-   "posted": "2026-09-17",
-   "added": "2026-10-17T22:26:50.000Z",
-   "pay": "$61.9k–$141k/yr",
-   "url": "https://aplyr.ai/jobs/8b564cdb82fa/university-2027-summer-games-data-scientist-intern-ft-walton-beach-fl?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games software developer intern huntsville al": {
-   "id": "95e5211cc20d",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Software Developer Intern - Huntsville, AL",
-   "locations": [
-    "Huntsville, AL"
-   ],
-   "section": "swe",
-   "posted": "2026-09-17",
-   "added": "2026-10-17T22:26:50.000Z",
-   "pay": "$52.9k–$108k/yr",
-   "url": "https://aplyr.ai/jobs/95e5211cc20d/university-2027-summer-games-software-developer-intern-huntsville-al?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games software developer intern annapolis junction md": {
-   "id": "fc0b05848192",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Software Developer Intern - Annapolis Junction, MD",
-   "locations": [
-    "Annapolis Junction, MD"
-   ],
-   "section": "swe",
-   "posted": "2026-09-17",
-   "added": "2026-10-17T22:26:50.000Z",
-   "pay": "$52.9k–$108k/yr",
-   "url": "https://aplyr.ai/jobs/fc0b05848192/university-2027-summer-games-software-developer-intern-annapolis-junction-md?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games data scientist intern honolulu hi": {
-   "id": "012dae51246a",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games, Data Scientist Intern - Honolulu, HI",
-   "locations": [
-    "Honolulu, HI"
-   ],
-   "section": "data",
-   "posted": "2026-09-17",
-   "added": "2026-10-17T22:26:50.000Z",
-   "pay": "$61.9k–$141k/yr",
-   "url": "https://aplyr.ai/jobs/012dae51246a/university-2027-summer-games-data-scientist-intern-honolulu-hi?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-17",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::enterprise cybersecurity data loss prevention intern": {
-   "id": "9962bc5dc93b",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Enterprise Cybersecurity Data Loss Prevention Intern",
-   "locations": [
-    "McLean, VA"
-   ],
-   "section": "swe",
-   "posted": "2026-09-15",
-   "added": "2026-10-17T22:26:50.000Z",
-   "url": "https://aplyr.ai/jobs/9962bc5dc93b/enterprise-cybersecurity-data-loss-prevention-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "vastspace.com::emerging talent electrical engineering internship": {
-   "id": "5d2e31284ae5",
-   "company": "Vast",
-   "companyUrl": "https://aplyr.ai/companies/vastspace?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Emerging Talent - Electrical Engineering Internship",
-   "locations": [
-    "Long Beach, California"
-   ],
-   "section": "hw",
-   "posted": "2026-09-10",
-   "added": "2026-09-17T08:01:29.000Z",
-   "pay": "$35–$42/hr",
-   "url": "https://aplyr.ai/jobs/5d2e31284ae5/emerging-talent-electrical-engineering-internship?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university summer 27 enterprise cybersecurity it policy intern": {
-   "id": "b3f300fc451e",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University – Summer 27, Enterprise Cybersecurity IT Policy Intern",
-   "locations": [
-    "McLean, VA"
-   ],
-   "section": "swe",
-   "posted": "2026-09-09",
-   "added": "2026-10-17T22:26:50.000Z",
-   "url": "https://aplyr.ai/jobs/b3f300fc451e/university-summer-27-enterprise-cybersecurity-it-policy-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university summer 27 enterprise cybersecurity data loss prevention intern": {
-   "id": "2f05baaf6839",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University – Summer 27, Enterprise Cybersecurity Data Loss Prevention Intern",
-   "locations": [
-    "McLean, VA"
-   ],
-   "section": "swe",
-   "posted": "2026-09-09",
-   "added": "2026-10-17T22:26:50.000Z",
-   "url": "https://aplyr.ai/jobs/2f05baaf6839/university-summer-27-enterprise-cybersecurity-data-loss-prevention-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university summer 27 enterprise cybersecurity vulnerability intern": {
-   "id": "4ca0d75c19f6",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University – Summer 27, Enterprise Cybersecurity Vulnerability Intern",
-   "locations": [
-    "McLean, VA"
-   ],
-   "section": "swe",
-   "posted": "2026-09-09",
-   "added": "2026-10-17T22:26:50.000Z",
-   "url": "https://aplyr.ai/jobs/4ca0d75c19f6/university-summer-27-enterprise-cybersecurity-vulnerability-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games software developer intern san diego ca": {
-   "id": "86f9b232c9bf",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Software Developer Intern - San Diego, CA",
-   "locations": [
-    "San Diego, CA"
-   ],
-   "section": "swe",
-   "posted": "2026-09-04",
-   "added": "2026-10-17T22:26:50.000Z",
-   "url": "https://aplyr.ai/jobs/86f9b232c9bf/university-2027-summer-games-software-developer-intern-san-diego-ca?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games data scientist intern san diego ca": {
-   "id": "abe3602ffaf5",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University - 2027 Summer Games Data Scientist Intern - San Diego, CA",
-   "locations": [
-    "San Diego, CA"
-   ],
-   "section": "data",
-   "posted": "2026-09-04",
-   "added": "2026-10-17T22:26:50.000Z",
-   "url": "https://aplyr.ai/jobs/abe3602ffaf5/university-2027-summer-games-data-scientist-intern-san-diego-ca?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "boozallen.com::university 2027 summer games software developer intern colorado springs co": {
-   "id": "368245a8b26a",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "University, 2027 Summer Games Software Developer Intern - Colorado Springs, CO",
-   "locations": [
-    "Colorado Springs, CO"
-   ],
-   "section": "swe",
-   "posted": "2026-09-04",
-   "added": "2026-10-17T22:26:50.000Z",
-   "url": "https://aplyr.ai/jobs/368245a8b26a/university-2027-summer-games-software-developer-intern-colorado-springs-co?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "newsbreak.com::new market launch intern mba nearby ai": {
-   "id": "0adcb258ed53",
-   "company": "NewsBreak",
-   "companyUrl": "https://aplyr.ai/companies/newsbreak?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "New Market Launch Intern (MBA), Nearby AI",
-   "locations": [
-    "Bellevue, Washington",
-    "Mountain View, California",
-    "New York, New York",
-    "Remote"
-   ],
-   "remote": true,
-   "section": "data",
-   "posted": "2026-09-03",
-   "added": "2026-09-17T06:46:01.000Z",
-   "pay": "$40–$60/hr",
-   "url": "https://aplyr.ai/jobs/0adcb258ed53/new-market-launch-intern-mba-nearby-ai?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "jumptrading.com::campus ai research engineer research automation intern": {
-   "id": "4efa962973d5",
-   "company": "Jump Trading",
-   "companyUrl": "https://aplyr.ai/companies/jumptrading?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Campus AI Research Engineer – Research Automation (Intern)",
-   "locations": [
-    "Chicago",
-    "New York"
-   ],
-   "section": "data",
-   "posted": "2026-07-08",
-   "added": "2026-09-17T06:30:57.000Z",
-   "pay": "$300k/yr",
-   "url": "https://aplyr.ai/jobs/4efa962973d5/campus-ai-research-engineer-research-automation-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "jumptrading.com::campus ai research engineer intern": {
-   "id": "38c8cb5e3672",
-   "company": "Jump Trading",
-   "companyUrl": "https://aplyr.ai/companies/jumptrading?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Campus AI Research Engineer (Intern)",
-   "locations": [
-    "Chicago",
-    "New York"
-   ],
-   "section": "data",
-   "posted": "2026-07-08",
-   "added": "2026-09-17T06:30:57.000Z",
-   "pay": "$300k/yr",
-   "url": "https://aplyr.ai/jobs/38c8cb5e3672/campus-ai-research-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10",
-   "closedAt": "2026-12-14"
-  },
-  "marvell.com::photonics design and test intern": {
-   "id": "9e0e2a1d8fa7",
-   "company": "Marvell",
-   "companyUrl": "https://aplyr.ai/companies/marvell?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Photonics Design and Test Intern",
-   "locations": [
-    "Athens, Greece"
-   ],
-   "section": "hw",
-   "posted": "2026-12-11",
-   "added": "2026-12-11T18:14:01.000Z",
-   "url": "https://aplyr.ai/jobs/9e0e2a1d8fa7/photonics-design-and-test-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-12",
-   "closedAt": "2026-12-13"
-  },
-  "amentum.com::software programmer intern": {
-   "id": "cee8fb57ff04",
-   "company": "Amentum",
-   "companyUrl": "https://aplyr.ai/companies/amentum?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Software Programmer Intern",
-   "locations": [
-    "US-TN-Tullahoma"
-   ],
-   "section": "swe",
-   "posted": "2026-12-11",
-   "added": "2026-12-11T02:21:25.000Z",
-   "url": "https://aplyr.ai/jobs/cee8fb57ff04/software-programmer-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-11",
-   "closedAt": "2026-12-13"
-  },
-  "trimble.com::ai quality assurance intern": {
-   "id": "6c5788fc726d",
-   "company": "Trimble",
-   "companyUrl": "https://aplyr.ai/companies/trimble?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "AI Quality Assurance Intern",
-   "locations": [
-    "US - OR, Lake Oswego"
-   ],
-   "section": "swe",
-   "posted": "2026-12-11",
-   "added": "2026-12-11T02:09:58.000Z",
-   "url": "https://aplyr.ai/jobs/6c5788fc726d/ai-quality-assurance-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-11",
-   "closedAt": "2026-12-13"
-  },
-  "trimble.com::devops engineering intern": {
-   "id": "7751ac38635a",
-   "company": "Trimble",
-   "companyUrl": "https://aplyr.ai/companies/trimble?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "DevOps Engineering Intern",
-   "locations": [
-    "US - OR, Lake Oswego"
-   ],
-   "section": "swe",
-   "posted": "2026-12-11",
-   "added": "2026-12-11T02:09:58.000Z",
-   "url": "https://aplyr.ai/jobs/7751ac38635a/devops-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-11",
-   "closedAt": "2026-12-13"
-  },
-  "lanteris.com::intern egse electrical ground support equipment engineer": {
-   "id": "c0a35fa3bef9",
-   "company": "Lanteris Space",
-   "companyUrl": "https://aplyr.ai/companies/lanteris?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern, EGSE (Electrical Ground Support Equipment) Engineer",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "section": "hw",
-   "posted": "2026-12-10",
-   "added": "2026-12-10T01:03:05.000Z",
-   "url": "https://aplyr.ai/jobs/c0a35fa3bef9/intern-egse-electrical-ground-support-equipment-engineer?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "firstSeen": "2026-12-10",
-   "closedAt": "2026-12-13"
-  },
-  "paulweiss.com::intern test a": {
-   "id": "9c345736d8f9",
-   "company": "Paul Weiss",
-   "companyUrl": "https://aplyr.ai/companies/paulweiss?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Intern Test A",
-   "locations": [
-    "New York, NY"
-   ],
-   "section": "swe",
-   "posted": "2026-12-09",
-   "added": "2026-12-10T04:50:27.000Z",
-   "url": "https://aplyr.ai/jobs/9c345736d8f9/intern-test-a?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-11",
-   "closedAt": "2026-12-13"
-  },
-  "fortrea.com::aiml rapid development studio internship": {
-   "id": "e8fa151d5168",
-   "company": "Fortrea",
-   "companyUrl": "https://aplyr.ai/companies/fortrea?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "AIML Rapid Development Studio Internship",
-   "locations": [
-    "Durham"
-   ],
-   "section": "data",
-   "posted": "2026-12-09",
-   "added": "2026-12-10T05:57:11.000Z",
-   "url": "https://aplyr.ai/jobs/e8fa151d5168/aiml-rapid-development-studio-internship?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-11",
-   "closedAt": "2026-12-13"
-  },
-  "amgen.com::grad intern biostatistics summer 2027": {
-   "id": "083dc54f4d53",
-   "company": "Amgen",
-   "companyUrl": "https://aplyr.ai/companies/amgen?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Grad Intern - Biostatistics (Summer 2027)",
-   "locations": [
-    "United States - Remote"
-   ],
-   "remote": true,
-   "section": "data",
-   "posted": "2026-12-09",
-   "added": "2026-12-11T05:51:33.000Z",
-   "url": "https://aplyr.ai/jobs/083dc54f4d53/grad-intern-biostatistics-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-11",
-   "closedAt": "2026-12-13"
-  },
-  "nvidia.com::product marketing manager for local ai mba intern summer 2027": {
-   "id": "d62af26e5841",
-   "company": "NVIDIA",
-   "companyUrl": "https://aplyr.ai/companies/nvidia?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Product Marketing Manager for Local AI MBA Intern, Summer 2027",
-   "locations": [
-    "US, CA, Santa Clara"
-   ],
-   "section": "data",
-   "posted": "2026-12-09",
-   "added": "2026-12-11T05:18:29.000Z",
-   "url": "https://aplyr.ai/jobs/d62af26e5841/product-marketing-manager-for-local-ai-mba-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-11",
-   "closedAt": "2026-12-13"
-  },
-  "zebra.com::2027 summer internship us firmware software engineer": {
-   "id": "4be7376bd3df",
-   "company": "Zebra Technologies",
-   "companyUrl": "https://aplyr.ai/companies/zebra?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "2027 Summer Internship (US) - Firmware / Software Engineer",
-   "locations": [
-    "Lincolnshire, Illinois"
-   ],
-   "section": "swe",
-   "posted": "2026-12-08",
-   "added": "2026-12-08T02:23:02.000Z",
-   "url": "https://aplyr.ai/jobs/4be7376bd3df/2027-summer-internship-us-firmware-software-engineer?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-08",
-   "closedAt": "2026-12-13"
-  },
-  "tencent.com::large model algorithm researcher intern": {
-   "id": "c5ea651e0ff0",
-   "company": "Tencent",
-   "companyUrl": "https://aplyr.ai/companies/tencent?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=company",
-   "title": "Large Model Algorithm Researcher Intern",
-   "locations": [
-    "US-California-Palo Alto"
-   ],
-   "section": "data",
-   "posted": "2026-12-04",
-   "added": "2026-12-05T22:52:21.000Z",
-   "url": "https://aplyr.ai/jobs/c5ea651e0ff0/large-model-algorithm-researcher-intern?utm_source=github&utm_medium=joblist&utm_campaign=summer-2027-internships&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-06",
-   "closedAt": "2026-12-13"
   }
  }
 }
